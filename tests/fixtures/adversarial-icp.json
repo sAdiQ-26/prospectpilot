@@ -1,0 +1,117 @@
+{
+  "description": "Held-out adversarial evaluation set. Frozen on 2026-12-13 BEFORE the second correction pass, and not edited afterwards. ICPs are paraphrases and boundary variants that do not appear in the reassessment report or in icp-eval.json. Each case probes fictional rows end to end through runSearch with the rule-based parser. expect: preview = must be shown with an unlocked email; no_preview = must not get a free preview (may be shown locked or dropped); drop = must not be shown at all. Row defaults: industry SaaS, 100 employees, valid verified email. Authored by the same AI assistant as the code; not independently labelled.",
+  "cases": [
+    { "id": "a01", "icp": "Heads of Engineering at companies with at most 200 employees", "rows": [
+      { "t": "Head of Engineering", "l": "Boston, MA", "n": 200, "expect": "preview" },
+      { "t": "Head of Engineering", "l": "Boston, MA", "n": 199, "expect": "preview" },
+      { "t": "Head of Engineering", "l": "Boston, MA", "n": 201, "expect": "drop" } ] },
+    { "id": "a02", "icp": "CFOs at firms with fewer than 100 staff", "rows": [
+      { "t": "CFO", "l": "Austin, TX", "n": 99, "expect": "preview" },
+      { "t": "Chief Financial Officer", "l": "Austin, TX", "n": 100, "expect": "drop" } ] },
+    { "id": "a03", "icp": "Product managers at companies with 100 or more employees", "rows": [
+      { "t": "Product Manager", "l": "Seattle, WA", "n": 100, "expect": "preview" },
+      { "t": "Senior Product Manager", "l": "Seattle, WA", "n": 99, "expect": "drop" } ] },
+    { "id": "a04", "icp": "Sales directors at companies with more than 1,000 employees", "rows": [
+      { "t": "Sales Director", "l": "Chicago, IL", "n": 1000, "expect": "drop" },
+      { "t": "Director of Sales", "l": "Chicago, IL", "n": 1001, "expect": "preview" } ] },
+    { "id": "a05", "icp": "CTOs at companies with not fewer than 20 employees", "rows": [
+      { "t": "CTO", "l": "Paris, France", "n": 20, "expect": "preview" },
+      { "t": "CTO", "l": "Paris, France", "n": 19, "expect": "drop" } ] },
+    { "id": "a06", "icp": "Marketing managers at companies of up to 50 people", "rows": [
+      { "t": "Marketing Manager", "l": "Madrid, Spain", "n": 50, "expect": "preview" },
+      { "t": "Marketing Manager", "l": "Madrid, Spain", "n": 51, "expect": "drop" } ] },
+    { "id": "a07", "icp": "VPs of Engineering at 500+ employee companies", "rows": [
+      { "t": "VP of Engineering", "l": "London, UK", "n": 500, "expect": "preview" },
+      { "t": "VP Engineering", "l": "London, UK", "n": 499, "expect": "drop" } ] },
+    { "id": "a08", "icp": "HR managers at companies with 250 employees or fewer", "rows": [
+      { "t": "HR Manager", "l": "Dublin, Ireland", "n": 250, "expect": "preview" },
+      { "t": "HR Manager", "l": "Dublin, Ireland", "n": 251, "expect": "drop" } ] },
+    { "id": "a09", "icp": "CTOs at SaaS companies with less than 50 employees", "rows": [
+      { "t": "CTO", "l": "Lisbon, Portugal", "n": 49, "expect": "preview" },
+      { "t": "CTO", "l": "Lisbon, Portugal", "n": 50, "expect": "drop" } ] },
+    { "id": "a10", "icp": "Heads of Customer Success at companies with under 1k employees", "rows": [
+      { "t": "Head of Customer Success", "l": "Toronto, Canada", "n": 999, "expect": "preview" },
+      { "t": "Head of Customer Success", "l": "Toronto, Canada", "n": 1000, "expect": "drop" } ] },
+    { "id": "a11", "icp": "Software engineers at companies with between 100 and 500 employees", "rows": [
+      { "t": "Software Engineer", "l": "Warsaw, Poland", "n": 100, "expect": "preview" },
+      { "t": "Software Engineer", "l": "Warsaw, Poland", "n": 500, "expect": "preview" },
+      { "t": "Software Engineer", "l": "Warsaw, Poland", "n": 501, "expect": "drop" },
+      { "t": "Software Engineer", "l": "Warsaw, Poland", "n": 99, "expect": "drop" } ] },
+    { "id": "a12", "icp": "COOs at e-commerce companies with exactly 300 employees", "rows": [
+      { "t": "COO", "l": "Amsterdam, Netherlands", "i": "E-commerce", "n": 300, "expect": "preview" },
+      { "t": "COO", "l": "Amsterdam, Netherlands", "i": "E-commerce", "n": 301, "expect": "drop" } ] },
+    { "id": "a13", "icp": "CTOs at companies with 50 employees", "rows": [
+      { "t": "CTO", "l": "Berlin, Germany", "n": 50, "expect": "preview" },
+      { "t": "CTO", "l": "Berlin, Germany", "n": 967, "expect": "no_preview" } ] },
+    { "id": "a14", "icp": "Founders in Brazil with no agencies and no recruiters", "rows": [
+      { "t": "Founder", "l": "Sao Paulo, Brazil", "i": "SaaS", "expect": "preview" },
+      { "t": "Senior Recruiter", "l": "Sao Paulo, Brazil", "i": "Staffing", "expect": "drop" },
+      { "t": "Co-Founder", "l": "Sao Paulo, Brazil", "i": "Marketing Agency", "expect": "drop" } ] },
+    { "id": "a15", "icp": "No recruiters. Heads of Talent in Sweden", "rows": [
+      { "t": "Head of Talent", "l": "Stockholm, Sweden", "expect": "preview" },
+      { "t": "Technical Recruiter", "l": "Stockholm, Sweden", "expect": "drop" } ] },
+    { "id": "a16", "icp": "Engineering managers in Munich, Germany", "rows": [
+      { "t": "Engineering Manager", "l": "Munich, Germany", "expect": "preview" },
+      { "t": "Engineering Manager", "l": "Hamburg, Germany", "expect": "drop" },
+      { "t": "Engineering Manager", "l": "Germany", "expect": "no_preview" } ] },
+    { "id": "a17", "icp": "Account executives in Toronto, Canada", "rows": [
+      { "t": "Account Executive", "l": "Toronto, ON, Canada", "expect": "preview" },
+      { "t": "Account Executive", "l": "Vancouver, Canada", "expect": "drop" } ] },
+    { "id": "a18", "icp": "Heads of Sales in Germany or Austria", "rows": [
+      { "t": "Head of Sales", "l": "Vienna, Austria", "expect": "preview" },
+      { "t": "Head of Sales", "l": "Hamburg, Germany", "expect": "preview" },
+      { "t": "Head of Sales", "l": "Zurich, Switzerland", "expect": "drop" } ] },
+    { "id": "a19", "icp": "CMOs in the United States, preferably in New York", "rows": [
+      { "t": "CMO", "l": "New York, NY", "expect": "preview" },
+      { "t": "Chief Marketing Officer", "l": "San Francisco, CA", "expect": "preview" },
+      { "t": "CMO", "l": "London, UK", "expect": "drop" } ] },
+    { "id": "a20", "icp": "Heads of Product in Europe, ideally the Netherlands", "rows": [
+      { "t": "Head of Product", "l": "Amsterdam, Netherlands", "expect": "preview" },
+      { "t": "Head of Product", "l": "Paris, France", "expect": "preview" },
+      { "t": "Head of Product", "l": "Toronto, Canada", "expect": "drop" } ] },
+    { "id": "a21", "icp": "Directors of Marketing and Sales Managers in Australia", "rows": [
+      { "t": "Director of Marketing", "l": "Sydney, Australia", "expect": "preview" },
+      { "t": "Sales Manager", "l": "Melbourne, Australia", "expect": "preview" },
+      { "t": "Director of Sales", "l": "Sydney, Australia", "expect": "no_preview" },
+      { "t": "Marketing Manager", "l": "Sydney, Australia", "expect": "no_preview" } ] },
+    { "id": "a22", "icp": "VP of Engineering in the UK", "rows": [
+      { "t": "VP, Engineering", "l": "London, UK", "expect": "preview" },
+      { "t": "SVP Engineering", "l": "Manchester, UK", "expect": "preview" },
+      { "t": "Executive Assistant to the VP of Engineering", "l": "London, UK", "expect": "no_preview" },
+      { "t": "Chief of Staff to VP Engineering", "l": "London, UK", "expect": "no_preview" },
+      { "t": "Former VP of Engineering", "l": "London, UK", "expect": "no_preview" },
+      { "t": "Director of Engineering", "l": "London, UK", "expect": "no_preview" } ] },
+    { "id": "a23", "icp": "CEOs of logistics companies", "rows": [
+      { "t": "CEO", "l": "Dubai, UAE", "i": "Logistics", "expect": "preview" },
+      { "t": "Assistant to the CEO", "l": "Dubai, UAE", "i": "Logistics", "expect": "no_preview" },
+      { "t": "CTO", "l": "Dubai, UAE", "i": "Logistics", "expect": "drop" } ] },
+    { "id": "a24", "icp": "Recruiters at staffing firms in Ireland", "rows": [
+      { "t": "Recruiter", "l": "Dublin, Ireland", "i": "Staffing", "expect": "preview" },
+      { "t": "Head of Talent Acquisition", "l": "Dublin, Ireland", "i": "Staffing", "expect": "no_preview" } ] },
+    { "id": "a25", "icp": "Companies using Salesforce in France", "rows": [
+      { "t": "VP of Sales", "l": "Paris, France", "expect": "no_preview" },
+      { "t": "CTO", "l": "Paris, France", "expect": "no_preview" } ] },
+    { "id": "a26", "icp": "Bookkeepers in Spain", "rows": [
+      { "t": "Bookkeeper", "l": "Madrid, Spain", "expect": "no_preview" },
+      { "t": "CFO", "l": "Barcelona, Spain", "expect": "no_preview" } ] },
+    { "id": "a27", "icp": "Founders at companies with 10-50 employees, excluding the UK", "rows": [
+      { "t": "Founder", "l": "Dublin, Ireland", "n": 30, "expect": "preview" },
+      { "t": "Founder", "l": "London, UK", "n": 30, "expect": "drop" },
+      { "t": "Founder", "l": "Dublin, Ireland", "n": 51, "expect": "drop" } ] },
+    { "id": "a28", "icp": "CTOs in Bengaluru", "rows": [
+      { "t": "CTO", "l": "Bangalore, India", "expect": "preview" },
+      { "t": "CTO", "l": "Mumbai, India", "expect": "drop" } ] },
+    { "id": "a29", "icp": "VP Marketing at fintech companies in Singapore", "rows": [
+      { "t": "VP Marketing", "l": "Singapore", "i": "Fintech", "expect": "preview" },
+      { "t": "VP Marketing", "l": "Singapore", "i": "Logistics", "expect": "drop" },
+      { "t": "Marketing Coordinator", "l": "Singapore", "i": "Fintech", "expect": "drop" } ] },
+    { "id": "a30", "icp": "Heads of Data in Japan, apart from agencies", "rows": [
+      { "t": "Head of Data", "l": "Tokyo, Japan", "i": "SaaS", "expect": "preview" },
+      { "t": "Head of Data", "l": "Tokyo, Japan", "i": "Marketing Agency", "expect": "drop" } ] },
+    { "id": "a31", "icp": "Sales managers in Canada using HubSpot", "rows": [
+      { "t": "Sales Manager", "l": "Toronto, Canada", "expect": "no_preview" } ] },
+    { "id": "a32", "icp": "Directors of Operations at logistics companies with no fewer than 200 employees", "rows": [
+      { "t": "Director of Operations", "l": "Chicago, IL", "i": "Logistics", "n": 200, "expect": "preview" },
+      { "t": "Director of Operations", "l": "Chicago, IL", "i": "Logistics", "n": 199, "expect": "drop" } ] }
+  ]
+}

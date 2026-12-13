@@ -1,0 +1,1073 @@
+{
+ "description": "ProspectPilot ICP benchmark. 'expected' = filters a careful human would extract (scored for field precision/recall). 'relevance' = criteria applied to the ground-truth attributes of tests/fixtures/candidate-pool.json to label relevance; it does not use any src/ matching code. Written 2026-12-13 before the benchmark was first run; see README \u2192 Benchmark for how labels were produced and their limits.",
+ "cases": [
+  {
+   "id": "c01",
+   "icp": "CFOs at fintech companies in India",
+   "expected": {
+    "jobTitles": [
+     "CFO"
+    ],
+    "industries": [
+     "Fintech"
+    ],
+    "locations": [
+     "India"
+    ]
+   },
+   "relevance": {
+    "roles": [
+     "cfo"
+    ],
+    "places": [
+     "IN"
+    ],
+    "industries": [
+     "fintech"
+    ]
+   }
+  },
+  {
+   "id": "c02",
+   "icp": "Founders in India excluding agencies and recruiters",
+   "expected": {
+    "jobTitles": [
+     "Founder"
+    ],
+    "locations": [
+     "India"
+    ],
+    "excludeTitles": [
+     "Recruiter"
+    ],
+    "excludeIndustries": [
+     "Marketing Agency"
+    ]
+   },
+   "relevance": {
+    "roles": [
+     "founder"
+    ],
+    "places": [
+     "IN"
+    ],
+    "excludeRoles": [
+     "recruiter"
+    ],
+    "excludeIndustries": [
+     "agency"
+    ]
+   }
+  },
+  {
+   "id": "c03",
+   "icp": "CTOs in Berlin",
+   "expected": {
+    "jobTitles": [
+     "CTO"
+    ],
+    "locations": [
+     "Berlin"
+    ]
+   },
+   "relevance": {
+    "roles": [
+     "cto"
+    ],
+    "places": [
+     "Berlin"
+    ]
+   }
+  },
+  {
+   "id": "c04",
+   "icp": "VP of Sales at SaaS companies in the US only",
+   "expected": {
+    "jobTitles": [
+     "VP of Sales"
+    ],
+    "industries": [
+     "SaaS"
+    ],
+    "locations": [
+     "United States"
+    ]
+   },
+   "relevance": {
+    "roles": [
+     "vp_sales"
+    ],
+    "places": [
+     "US"
+    ],
+    "industries": [
+     "saas"
+    ]
+   }
+  },
+  {
+   "id": "c05",
+   "icp": "HR directors at companies with under 51 employees",
+   "expected": {
+    "jobTitles": [
+     "HR Director"
+    ],
+    "employeeMax": 50
+   },
+   "relevance": {
+    "roles": [
+     "hr_director"
+    ],
+    "employees": [
+     null,
+     50
+    ]
+   }
+  },
+  {
+   "id": "c06",
+   "icp": "Heads of Sales at 50-500 person SaaS companies",
+   "expected": {
+    "jobTitles": [
+     "Head of Sales"
+    ],
+    "industries": [
+     "SaaS"
+    ],
+    "employeeMin": 50,
+    "employeeMax": 500
+   },
+   "relevance": {
+    "roles": [
+     "head_sales"
+    ],
+    "industries": [
+     "saas"
+    ],
+    "employees": [
+     50,
+     500
+    ]
+   }
+  },
+  {
+   "id": "c07",
+   "icp": "Marketing managers in Europe excluding Germany",
+   "expected": {
+    "jobTitles": [
+     "Marketing Manager"
+    ],
+    "locations": [
+     "Europe"
+    ],
+    "excludeLocations": [
+     "Germany"
+    ]
+   },
+   "relevance": {
+    "roles": [
+     "marketing_manager"
+    ],
+    "places": [
+     "Europe"
+    ],
+    "excludePlaces": [
+     "DE"
+    ]
+   }
+  },
+  {
+   "id": "c08",
+   "icp": "VP Sales at B2B SaaS companies using HubSpot",
+   "expected": {
+    "jobTitles": [
+     "VP of Sales"
+    ],
+    "industries": [
+     "SaaS"
+    ],
+    "keywords": [
+     "HubSpot"
+    ]
+   },
+   "relevance": {
+    "roles": [
+     "vp_sales"
+    ],
+    "industries": [
+     "saas"
+    ],
+    "unverifiable": [
+     "HubSpot"
+    ]
+   }
+  },
+  {
+   "id": "c09",
+   "icp": "VPs and Heads of Sales at B2B SaaS companies with 50-500 employees in the United States, excluding agencies",
+   "expected": {
+    "jobTitles": [
+     "VP of Sales",
+     "Head of Sales"
+    ],
+    "industries": [
+     "SaaS"
+    ],
+    "locations": [
+     "United States"
+    ],
+    "employeeMin": 50,
+    "employeeMax": 500,
+    "excludeIndustries": [
+     "Marketing Agency"
+    ]
+   },
+   "relevance": {
+    "roles": [
+     "vp_sales",
+     "head_sales"
+    ],
+    "places": [
+     "US"
+    ],
+    "industries": [
+     "saas"
+    ],
+    "employees": [
+     50,
+     500
+    ],
+    "excludeIndustries": [
+     "agency"
+    ]
+   }
+  },
+  {
+   "id": "c10",
+   "icp": "CEOs of e-commerce companies in the UK",
+   "expected": {
+    "jobTitles": [
+     "CEO"
+    ],
+    "industries": [
+     "E-commerce"
+    ],
+    "locations": [
+     "United Kingdom"
+    ]
+   },
+   "relevance": {
+    "roles": [
+     "ceo"
+    ],
+    "places": [
+     "GB"
+    ],
+    "industries": [
+     "ecommerce"
+    ]
+   }
+  },
+  {
+   "id": "c11",
+   "icp": "Heads of Marketing at healthcare companies with over 1000 employees",
+   "expected": {
+    "jobTitles": [
+     "Head of Marketing"
+    ],
+    "industries": [
+     "Healthcare"
+    ],
+    "employeeMin": 1001
+   },
+   "relevance": {
+    "roles": [
+     "head_marketing"
+    ],
+    "industries": [
+     "healthcare"
+    ],
+    "employees": [
+     1001,
+     null
+    ]
+   }
+  },
+  {
+   "id": "c12",
+   "icp": "Engineering managers at cybersecurity companies in Canada",
+   "expected": {
+    "jobTitles": [
+     "Engineering Manager"
+    ],
+    "industries": [
+     "Cybersecurity"
+    ],
+    "locations": [
+     "Canada"
+    ]
+   },
+   "relevance": {
+    "roles": [
+     "eng_manager"
+    ],
+    "places": [
+     "CA"
+    ],
+    "industries": [
+     "cybersecurity"
+    ]
+   }
+  },
+  {
+   "id": "c13",
+   "icp": "CMOs at SaaS companies in Australia",
+   "expected": {
+    "jobTitles": [
+     "CMO"
+    ],
+    "industries": [
+     "SaaS"
+    ],
+    "locations": [
+     "Australia"
+    ]
+   },
+   "relevance": {
+    "roles": [
+     "cmo"
+    ],
+    "places": [
+     "AU"
+    ],
+    "industries": [
+     "saas"
+    ]
+   }
+  },
+  {
+   "id": "c14",
+   "icp": "Founders of fintech startups in Singapore",
+   "expected": {
+    "jobTitles": [
+     "Founder"
+    ],
+    "industries": [
+     "Fintech"
+    ],
+    "locations": [
+     "Singapore"
+    ],
+    "employeeMin": 1,
+    "employeeMax": 200,
+    "preferred": [
+     "companySize"
+    ]
+   },
+   "relevance": {
+    "roles": [
+     "founder"
+    ],
+    "places": [
+     "SG"
+    ],
+    "industries": [
+     "fintech"
+    ]
+   }
+  },
+  {
+   "id": "c15",
+   "icp": "Recruiters at staffing agencies in the United Kingdom",
+   "expected": {
+    "jobTitles": [
+     "Recruiter"
+    ],
+    "industries": [
+     "Recruiting"
+    ],
+    "locations": [
+     "United Kingdom"
+    ]
+   },
+   "relevance": {
+    "roles": [
+     "recruiter"
+    ],
+    "places": [
+     "GB"
+    ],
+    "industries": [
+     "staffing"
+    ]
+   }
+  },
+  {
+   "id": "c16",
+   "icp": "Account Executives at SaaS companies in Germany with 51-200 employees",
+   "expected": {
+    "jobTitles": [
+     "Account Executive"
+    ],
+    "industries": [
+     "SaaS"
+    ],
+    "locations": [
+     "Germany"
+    ],
+    "employeeMin": 51,
+    "employeeMax": 200
+   },
+   "relevance": {
+    "roles": [
+     "ae"
+    ],
+    "places": [
+     "DE"
+    ],
+    "industries": [
+     "saas"
+    ],
+    "employees": [
+     51,
+     200
+    ]
+   }
+  },
+  {
+   "id": "c17",
+   "icp": "COOs at logistics companies in the Netherlands",
+   "expected": {
+    "jobTitles": [
+     "COO"
+    ],
+    "industries": [
+     "Logistics"
+    ],
+    "locations": [
+     "Netherlands"
+    ]
+   },
+   "relevance": {
+    "roles": [
+     "coo"
+    ],
+    "places": [
+     "NL"
+    ],
+    "industries": [
+     "logistics"
+    ]
+   }
+  },
+  {
+   "id": "c18",
+   "icp": "Heads of Customer Success at SaaS companies in North America",
+   "expected": {
+    "jobTitles": [
+     "Head of Customer Success"
+    ],
+    "industries": [
+     "SaaS"
+    ],
+    "locations": [
+     "North America"
+    ]
+   },
+   "relevance": {
+    "roles": [
+     "head_cs"
+    ],
+    "places": [
+     "North America"
+    ],
+    "industries": [
+     "saas"
+    ]
+   }
+  },
+  {
+   "id": "c19",
+   "icp": "CTOs at fintech companies in London",
+   "expected": {
+    "jobTitles": [
+     "CTO"
+    ],
+    "industries": [
+     "Fintech"
+    ],
+    "locations": [
+     "London"
+    ]
+   },
+   "relevance": {
+    "roles": [
+     "cto"
+    ],
+    "places": [
+     "London"
+    ],
+    "industries": [
+     "fintech"
+    ]
+   }
+  },
+  {
+   "id": "c20",
+   "icp": "HR directors in India at companies with over 500 employees",
+   "expected": {
+    "jobTitles": [
+     "HR Director"
+    ],
+    "locations": [
+     "India"
+    ],
+    "employeeMin": 501
+   },
+   "relevance": {
+    "roles": [
+     "hr_director"
+    ],
+    "places": [
+     "IN"
+    ],
+    "employees": [
+     501,
+     null
+    ]
+   }
+  },
+  {
+   "id": "c21",
+   "icp": "VP of Marketing at e-commerce companies in France",
+   "expected": {
+    "jobTitles": [
+     "VP of Marketing"
+    ],
+    "industries": [
+     "E-commerce"
+    ],
+    "locations": [
+     "France"
+    ]
+   },
+   "relevance": {
+    "roles": [
+     "vp_marketing"
+    ],
+    "places": [
+     "FR"
+    ],
+    "industries": [
+     "ecommerce"
+    ]
+   }
+  },
+  {
+   "id": "c22",
+   "icp": "Software engineers in Ukraine",
+   "expected": {
+    "jobTitles": [
+     "Software Engineer"
+    ],
+    "locations": [
+     "Ukraine"
+    ]
+   },
+   "relevance": {
+    "roles": [
+     "engineer"
+    ],
+    "places": [
+     "UA"
+    ]
+   }
+  },
+  {
+   "id": "c23",
+   "icp": "CEOs in Australia",
+   "expected": {
+    "jobTitles": [
+     "CEO"
+    ],
+    "locations": [
+     "Australia"
+    ]
+   },
+   "relevance": {
+    "roles": [
+     "ceo"
+    ],
+    "places": [
+     "AU"
+    ]
+   }
+  },
+  {
+   "id": "c24",
+   "icp": "Sales directors at manufacturing companies in Brazil",
+   "expected": {
+    "jobTitles": [
+     "Sales Director"
+    ],
+    "industries": [
+     "Manufacturing"
+    ],
+    "locations": [
+     "Brazil"
+    ]
+   },
+   "relevance": {
+    "roles": [
+     "head_sales"
+    ],
+    "places": [
+     "BR"
+    ],
+    "industries": [
+     "manufacturing"
+    ]
+   }
+  },
+  {
+   "id": "c25",
+   "icp": "Founders and CTOs of fintech startups in the UK, excluding recruiters",
+   "expected": {
+    "jobTitles": [
+     "Founder",
+     "CTO"
+    ],
+    "industries": [
+     "Fintech"
+    ],
+    "locations": [
+     "United Kingdom"
+    ],
+    "employeeMin": 1,
+    "employeeMax": 200,
+    "preferred": [
+     "companySize"
+    ],
+    "excludeTitles": [
+     "Recruiter"
+    ]
+   },
+   "relevance": {
+    "roles": [
+     "founder",
+     "cto"
+    ],
+    "places": [
+     "GB"
+    ],
+    "industries": [
+     "fintech"
+    ],
+    "excludeRoles": [
+     "recruiter"
+    ]
+   }
+  },
+  {
+   "id": "c26",
+   "icp": "Marketing managers at SaaS companies, ideally in Germany",
+   "expected": {
+    "jobTitles": [
+     "Marketing Manager"
+    ],
+    "industries": [
+     "SaaS"
+    ],
+    "locations": [
+     "Germany"
+    ],
+    "preferred": [
+     "location"
+    ]
+   },
+   "relevance": {
+    "roles": [
+     "marketing_manager"
+    ],
+    "industries": [
+     "saas"
+    ]
+   }
+  },
+  {
+   "id": "c27",
+   "icp": "CFOs at companies with 1000-5000 employees in the United States",
+   "expected": {
+    "jobTitles": [
+     "CFO"
+    ],
+    "locations": [
+     "United States"
+    ],
+    "employeeMin": 1000,
+    "employeeMax": 5000
+   },
+   "relevance": {
+    "roles": [
+     "cfo"
+    ],
+    "places": [
+     "US"
+    ],
+    "employees": [
+     1000,
+     5000
+    ]
+   }
+  },
+  {
+   "id": "c28",
+   "icp": "Heads of Sales in San Francisco",
+   "expected": {
+    "jobTitles": [
+     "Head of Sales"
+    ],
+    "locations": [
+     "San Francisco"
+    ]
+   },
+   "relevance": {
+    "roles": [
+     "head_sales"
+    ],
+    "places": [
+     "San Francisco"
+    ]
+   }
+  },
+  {
+   "id": "c29",
+   "icp": "Operations managers at logistics companies in India, excluding Mumbai",
+   "expected": {
+    "jobTitles": [
+     "Operations Manager"
+    ],
+    "industries": [
+     "Logistics"
+    ],
+    "locations": [
+     "India"
+    ],
+    "excludeLocations": [
+     "Mumbai"
+    ]
+   },
+   "relevance": {
+    "roles": [
+     "ops_manager"
+    ],
+    "places": [
+     "IN"
+    ],
+    "industries": [
+     "logistics"
+    ],
+    "excludePlaces": [
+     "Mumbai"
+    ]
+   }
+  },
+  {
+   "id": "c30",
+   "icp": "CEOs at SaaS companies in the DACH region",
+   "expected": {
+    "jobTitles": [
+     "CEO"
+    ],
+    "industries": [
+     "SaaS"
+    ],
+    "locations": [
+     "DACH"
+    ]
+   },
+   "relevance": {
+    "roles": [
+     "ceo"
+    ],
+    "places": [
+     "DACH"
+    ],
+    "industries": [
+     "saas"
+    ]
+   }
+  },
+  {
+   "id": "c31",
+   "icp": "VPs of Sales in Europe excluding the United Kingdom",
+   "expected": {
+    "jobTitles": [
+     "VP of Sales"
+    ],
+    "locations": [
+     "Europe"
+    ],
+    "excludeLocations": [
+     "United Kingdom"
+    ]
+   },
+   "relevance": {
+    "roles": [
+     "vp_sales"
+    ],
+    "places": [
+     "Europe"
+    ],
+    "excludePlaces": [
+     "GB"
+    ]
+   }
+  },
+  {
+   "id": "c32",
+   "icp": "Financial controllers at manufacturing companies in Germany",
+   "expected": {
+    "jobTitles": [
+     "Controller"
+    ],
+    "industries": [
+     "Manufacturing"
+    ],
+    "locations": [
+     "Germany"
+    ]
+   },
+   "relevance": {
+    "roles": [
+     "controller"
+    ],
+    "places": [
+     "DE"
+    ],
+    "industries": [
+     "manufacturing"
+    ]
+   }
+  },
+  {
+   "id": "c33",
+   "icp": "Heads of People at companies with fewer than 200 employees in Canada",
+   "expected": {
+    "jobTitles": [
+     "Head of People"
+    ],
+    "locations": [
+     "Canada"
+    ],
+    "employeeMax": 199
+   },
+   "relevance": {
+    "roles": [
+     "hr_director"
+    ],
+    "places": [
+     "CA"
+    ],
+    "employees": [
+     null,
+     199
+    ]
+   }
+  },
+  {
+   "id": "c34",
+   "icp": "SDRs at SaaS companies in the US",
+   "expected": {
+    "jobTitles": [
+     "SDR"
+    ],
+    "industries": [
+     "SaaS"
+    ],
+    "locations": [
+     "United States"
+    ]
+   },
+   "relevance": {
+    "roles": [
+     "sdr"
+    ],
+    "places": [
+     "US"
+    ],
+    "industries": [
+     "saas"
+    ]
+   }
+  },
+  {
+   "id": "c35",
+   "icp": "CMOs at cybersecurity companies with at least 200 employees",
+   "expected": {
+    "jobTitles": [
+     "CMO"
+    ],
+    "industries": [
+     "Cybersecurity"
+    ],
+    "employeeMin": 200
+   },
+   "relevance": {
+    "roles": [
+     "cmo"
+    ],
+    "industries": [
+     "cybersecurity"
+    ],
+    "employees": [
+     200,
+     null
+    ]
+   }
+  },
+  {
+   "id": "c36",
+   "icp": "Founders in Spain excluding marketing agencies",
+   "expected": {
+    "jobTitles": [
+     "Founder"
+    ],
+    "locations": [
+     "Spain"
+    ],
+    "excludeIndustries": [
+     "Marketing Agency"
+    ]
+   },
+   "relevance": {
+    "roles": [
+     "founder"
+    ],
+    "places": [
+     "ES"
+    ],
+    "excludeIndustries": [
+     "agency"
+    ]
+   }
+  },
+  {
+   "id": "c37",
+   "icp": "Directors of Customer Success at healthcare companies in the UK",
+   "expected": {
+    "jobTitles": [
+     "Director of Customer Success"
+    ],
+    "industries": [
+     "Healthcare"
+    ],
+    "locations": [
+     "United Kingdom"
+    ]
+   },
+   "relevance": {
+    "roles": [
+     "head_cs"
+    ],
+    "places": [
+     "GB"
+    ],
+    "industries": [
+     "healthcare"
+    ]
+   }
+  },
+  {
+   "id": "c38",
+   "icp": "CTOs at edtech companies in India with up to 50 employees",
+   "expected": {
+    "jobTitles": [
+     "CTO"
+    ],
+    "industries": [
+     "Education"
+    ],
+    "locations": [
+     "India"
+    ],
+    "employeeMax": 50
+   },
+   "relevance": {
+    "roles": [
+     "cto"
+    ],
+    "places": [
+     "IN"
+    ],
+    "industries": [
+     "edtech"
+    ],
+    "employees": [
+     null,
+     50
+    ]
+   }
+  },
+  {
+   "id": "c39",
+   "icp": "Heads of Marketing at fintech companies in Singapore or Australia",
+   "expected": {
+    "jobTitles": [
+     "Head of Marketing"
+    ],
+    "industries": [
+     "Fintech"
+    ],
+    "locations": [
+     "Singapore",
+     "Australia"
+    ]
+   },
+   "relevance": {
+    "roles": [
+     "head_marketing"
+    ],
+    "places": [
+     "SG",
+     "AU"
+    ],
+    "industries": [
+     "fintech"
+    ]
+   }
+  },
+  {
+   "id": "c40",
+   "icp": "Chief Operating Officers at e-commerce companies in Canada, not including agencies",
+   "expected": {
+    "jobTitles": [
+     "COO"
+    ],
+    "industries": [
+     "E-commerce"
+    ],
+    "locations": [
+     "Canada"
+    ],
+    "excludeIndustries": [
+     "Marketing Agency"
+    ]
+   },
+   "relevance": {
+    "roles": [
+     "coo"
+    ],
+    "places": [
+     "CA"
+    ],
+    "industries": [
+     "ecommerce"
+    ],
+    "excludeIndustries": [
+     "agency"
+    ]
+   }
+  }
+ ]
+}

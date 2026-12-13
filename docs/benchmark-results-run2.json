@@ -1,0 +1,1592 @@
+{
+  "summary": {
+    "cases": 40,
+    "poolRows": 640,
+    "extraction": {
+      "parser": "rule-based",
+      "microPrecision": 0.9927536231884058,
+      "microRecall": 1,
+      "casesWithHardConstraintViolation": 0,
+      "fields": {
+        "jobTitles": {
+          "tp": 42,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "industries": {
+          "tp": 28,
+          "fp": 1,
+          "fn": 0,
+          "precision": 0.9655172413793104,
+          "recall": 1
+        },
+        "locations": {
+          "tp": 36,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "keywords": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "excludeTitles": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "excludeIndustries": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "excludeLocations": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "preferred": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "employeeBounds": {
+          "tp": 18,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        }
+      }
+    },
+    "ranking": {
+      "unranked": {
+        "precisionAt10": 0.09500000000000003,
+        "recallAt10": 0.12869047619047622,
+        "relevantInTop10": 38,
+        "shownInTop10": 400,
+        "wastedReveals": 362
+      },
+      "rankedRuleParsed": {
+        "precisionAt10": 0.822450396825397,
+        "recallAt10": 0.9857638888888888,
+        "relevantInTop10": 282,
+        "shownInTop10": 350,
+        "wastedReveals": 68
+      },
+      "rankedOracleFilters": {
+        "precisionAt10": 0.822450396825397,
+        "recallAt10": 0.9857638888888888,
+        "relevantInTop10": 282,
+        "shownInTop10": 350,
+        "wastedReveals": 68
+      },
+      "freePreviewsRuleParsed": {
+        "precisionAt10": 0.9363988095238096,
+        "recallAt10": 0.8151686507936506,
+        "relevantInTop10": 237,
+        "shownInTop10": 254,
+        "wastedReveals": 17
+      },
+      "totalRelevant": 327,
+      "relevantDroppedRuleParsed": 0,
+      "relevantDroppedOracle": 0
+    }
+  },
+  "cases": [
+    {
+      "id": "c01",
+      "icp": "CFOs at fintech companies in India",
+      "candidates": 144,
+      "relevant": 6,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 0,
+        "wasted": 10,
+        "precision": 0,
+        "recallAtK": 0
+      },
+      "rankedParsed": {
+        "k": 6,
+        "relevantInTopK": 6,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 6,
+        "relevantInTopK": 6,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 4,
+        "relevantInTopK": 4,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 0.6666666666666666
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c02",
+      "icp": "Founders in India excluding agencies and recruiters",
+      "candidates": 105,
+      "relevant": 7,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 0,
+        "wasted": 10,
+        "precision": 0,
+        "recallAtK": 0
+      },
+      "rankedParsed": {
+        "k": 10,
+        "relevantInTopK": 7,
+        "wasted": 3,
+        "precision": 0.7,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 10,
+        "relevantInTopK": 7,
+        "wasted": 3,
+        "precision": 0.7,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 8,
+        "relevantInTopK": 7,
+        "wasted": 1,
+        "precision": 0.875,
+        "recallAtK": 1
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c03",
+      "icp": "CTOs in Berlin",
+      "candidates": 52,
+      "relevant": 6,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 2,
+        "wasted": 8,
+        "precision": 0.2,
+        "recallAtK": 0.3333333333333333
+      },
+      "rankedParsed": {
+        "k": 9,
+        "relevantInTopK": 6,
+        "wasted": 3,
+        "precision": 0.6666666666666666,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 9,
+        "relevantInTopK": 6,
+        "wasted": 3,
+        "precision": 0.6666666666666666,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 5,
+        "relevantInTopK": 5,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 0.8333333333333334
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c04",
+      "icp": "VP of Sales at SaaS companies in the US only",
+      "candidates": 184,
+      "relevant": 8,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 1,
+        "wasted": 9,
+        "precision": 0.1,
+        "recallAtK": 0.125
+      },
+      "rankedParsed": {
+        "k": 10,
+        "relevantInTopK": 7,
+        "wasted": 3,
+        "precision": 0.7,
+        "recallAtK": 0.875
+      },
+      "rankedOracle": {
+        "k": 10,
+        "relevantInTopK": 7,
+        "wasted": 3,
+        "precision": 0.7,
+        "recallAtK": 0.875
+      },
+      "previewsParsed": {
+        "k": 10,
+        "relevantInTopK": 7,
+        "wasted": 3,
+        "precision": 0.7,
+        "recallAtK": 0.875
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c05",
+      "icp": "HR directors at companies with under 51 employees",
+      "candidates": 40,
+      "relevant": 17,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 5,
+        "wasted": 5,
+        "precision": 0.5,
+        "recallAtK": 0.5
+      },
+      "rankedParsed": {
+        "k": 10,
+        "relevantInTopK": 10,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 10,
+        "relevantInTopK": 10,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 10,
+        "relevantInTopK": 10,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c06",
+      "icp": "Heads of Sales at 50-500 person SaaS companies",
+      "candidates": 158,
+      "relevant": 12,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 1,
+        "wasted": 9,
+        "precision": 0.1,
+        "recallAtK": 0.1
+      },
+      "rankedParsed": {
+        "k": 10,
+        "relevantInTopK": 10,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 10,
+        "relevantInTopK": 10,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 10,
+        "relevantInTopK": 10,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c07",
+      "icp": "Marketing managers in Europe excluding Germany",
+      "candidates": 317,
+      "relevant": 19,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 1,
+        "wasted": 9,
+        "precision": 0.1,
+        "recallAtK": 0.1
+      },
+      "rankedParsed": {
+        "k": 10,
+        "relevantInTopK": 10,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 10,
+        "relevantInTopK": 10,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 10,
+        "relevantInTopK": 10,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c08",
+      "icp": "VP Sales at B2B SaaS companies using HubSpot",
+      "candidates": 147,
+      "relevant": 21,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 2,
+        "wasted": 8,
+        "precision": 0.2,
+        "recallAtK": 0.2
+      },
+      "rankedParsed": {
+        "k": 10,
+        "relevantInTopK": 10,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 10,
+        "relevantInTopK": 10,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 10,
+        "relevantInTopK": 10,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c09",
+      "icp": "VPs and Heads of Sales at B2B SaaS companies with 50-500 employees in the United States, excluding agencies",
+      "candidates": 207,
+      "relevant": 7,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 2,
+        "wasted": 8,
+        "precision": 0.2,
+        "recallAtK": 0.2857142857142857
+      },
+      "rankedParsed": {
+        "k": 10,
+        "relevantInTopK": 7,
+        "wasted": 3,
+        "precision": 0.7,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 10,
+        "relevantInTopK": 7,
+        "wasted": 3,
+        "precision": 0.7,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 6,
+        "relevantInTopK": 6,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 0.8571428571428571
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c10",
+      "icp": "CEOs of e-commerce companies in the UK",
+      "candidates": 177,
+      "relevant": 6,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 0,
+        "wasted": 10,
+        "precision": 0,
+        "recallAtK": 0
+      },
+      "rankedParsed": {
+        "k": 10,
+        "relevantInTopK": 6,
+        "wasted": 4,
+        "precision": 0.6,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 10,
+        "relevantInTopK": 6,
+        "wasted": 4,
+        "precision": 0.6,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 5,
+        "relevantInTopK": 5,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 0.8333333333333334
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c11",
+      "icp": "Heads of Marketing at healthcare companies with over 1000 employees",
+      "candidates": 77,
+      "relevant": 6,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 0,
+        "wasted": 10,
+        "precision": 0,
+        "recallAtK": 0
+      },
+      "rankedParsed": {
+        "k": 7,
+        "relevantInTopK": 6,
+        "wasted": 1,
+        "precision": 0.8571428571428571,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 7,
+        "relevantInTopK": 6,
+        "wasted": 1,
+        "precision": 0.8571428571428571,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 6,
+        "relevantInTopK": 5,
+        "wasted": 1,
+        "precision": 0.8333333333333334,
+        "recallAtK": 0.8333333333333334
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c12",
+      "icp": "Engineering managers at cybersecurity companies in Canada",
+      "candidates": 109,
+      "relevant": 6,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 0,
+        "wasted": 10,
+        "precision": 0,
+        "recallAtK": 0
+      },
+      "rankedParsed": {
+        "k": 10,
+        "relevantInTopK": 6,
+        "wasted": 4,
+        "precision": 0.6,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 10,
+        "relevantInTopK": 6,
+        "wasted": 4,
+        "precision": 0.6,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 5,
+        "relevantInTopK": 4,
+        "wasted": 1,
+        "precision": 0.8,
+        "recallAtK": 0.6666666666666666
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c13",
+      "icp": "CMOs at SaaS companies in Australia",
+      "candidates": 178,
+      "relevant": 6,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 0,
+        "wasted": 10,
+        "precision": 0,
+        "recallAtK": 0
+      },
+      "rankedParsed": {
+        "k": 10,
+        "relevantInTopK": 6,
+        "wasted": 4,
+        "precision": 0.6,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 10,
+        "relevantInTopK": 6,
+        "wasted": 4,
+        "precision": 0.6,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 5,
+        "relevantInTopK": 4,
+        "wasted": 1,
+        "precision": 0.8,
+        "recallAtK": 0.6666666666666666
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c14",
+      "icp": "Founders of fintech startups in Singapore",
+      "candidates": 117,
+      "relevant": 6,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 3,
+        "wasted": 7,
+        "precision": 0.3,
+        "recallAtK": 0.5
+      },
+      "rankedParsed": {
+        "k": 10,
+        "relevantInTopK": 6,
+        "wasted": 4,
+        "precision": 0.6,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 10,
+        "relevantInTopK": 6,
+        "wasted": 4,
+        "precision": 0.6,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 1,
+        "relevantInTopK": 1,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 0.16666666666666666
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c15",
+      "icp": "Recruiters at staffing agencies in the United Kingdom",
+      "candidates": 126,
+      "relevant": 7,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 1,
+        "wasted": 9,
+        "precision": 0.1,
+        "recallAtK": 0.14285714285714285
+      },
+      "rankedParsed": {
+        "k": 9,
+        "relevantInTopK": 7,
+        "wasted": 2,
+        "precision": 0.7777777777777778,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 9,
+        "relevantInTopK": 7,
+        "wasted": 2,
+        "precision": 0.7777777777777778,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 7,
+        "relevantInTopK": 7,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c16",
+      "icp": "Account Executives at SaaS companies in Germany with 51-200 employees",
+      "candidates": 172,
+      "relevant": 6,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 0,
+        "wasted": 10,
+        "precision": 0,
+        "recallAtK": 0
+      },
+      "rankedParsed": {
+        "k": 8,
+        "relevantInTopK": 6,
+        "wasted": 2,
+        "precision": 0.75,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 8,
+        "relevantInTopK": 6,
+        "wasted": 2,
+        "precision": 0.75,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 6,
+        "relevantInTopK": 5,
+        "wasted": 1,
+        "precision": 0.8333333333333334,
+        "recallAtK": 0.8333333333333334
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c17",
+      "icp": "COOs at logistics companies in the Netherlands",
+      "candidates": 88,
+      "relevant": 6,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 0,
+        "wasted": 10,
+        "precision": 0,
+        "recallAtK": 0
+      },
+      "rankedParsed": {
+        "k": 6,
+        "relevantInTopK": 6,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 6,
+        "relevantInTopK": 6,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 5,
+        "relevantInTopK": 5,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 0.8333333333333334
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c18",
+      "icp": "Heads of Customer Success at SaaS companies in North America",
+      "candidates": 219,
+      "relevant": 6,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 0,
+        "wasted": 10,
+        "precision": 0,
+        "recallAtK": 0
+      },
+      "rankedParsed": {
+        "k": 7,
+        "relevantInTopK": 6,
+        "wasted": 1,
+        "precision": 0.8571428571428571,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 7,
+        "relevantInTopK": 6,
+        "wasted": 1,
+        "precision": 0.8571428571428571,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 4,
+        "relevantInTopK": 4,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 0.6666666666666666
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c19",
+      "icp": "CTOs at fintech companies in London",
+      "candidates": 115,
+      "relevant": 6,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 2,
+        "wasted": 8,
+        "precision": 0.2,
+        "recallAtK": 0.3333333333333333
+      },
+      "rankedParsed": {
+        "k": 10,
+        "relevantInTopK": 6,
+        "wasted": 4,
+        "precision": 0.6,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 10,
+        "relevantInTopK": 6,
+        "wasted": 4,
+        "precision": 0.6,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 4,
+        "relevantInTopK": 4,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 0.6666666666666666
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c20",
+      "icp": "HR directors in India at companies with over 500 employees",
+      "candidates": 104,
+      "relevant": 8,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 0,
+        "wasted": 10,
+        "precision": 0,
+        "recallAtK": 0
+      },
+      "rankedParsed": {
+        "k": 8,
+        "relevantInTopK": 8,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 8,
+        "relevantInTopK": 8,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 7,
+        "relevantInTopK": 7,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 0.875
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c21",
+      "icp": "VP of Marketing at e-commerce companies in France",
+      "candidates": 107,
+      "relevant": 6,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 1,
+        "wasted": 9,
+        "precision": 0.1,
+        "recallAtK": 0.16666666666666666
+      },
+      "rankedParsed": {
+        "k": 7,
+        "relevantInTopK": 6,
+        "wasted": 1,
+        "precision": 0.8571428571428571,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 7,
+        "relevantInTopK": 6,
+        "wasted": 1,
+        "precision": 0.8571428571428571,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 5,
+        "relevantInTopK": 5,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 0.8333333333333334
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c22",
+      "icp": "Software engineers in Ukraine",
+      "candidates": 41,
+      "relevant": 8,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 2,
+        "wasted": 8,
+        "precision": 0.2,
+        "recallAtK": 0.25
+      },
+      "rankedParsed": {
+        "k": 10,
+        "relevantInTopK": 8,
+        "wasted": 2,
+        "precision": 0.8,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 10,
+        "relevantInTopK": 8,
+        "wasted": 2,
+        "precision": 0.8,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 6,
+        "relevantInTopK": 6,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 0.75
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c23",
+      "icp": "CEOs in Australia",
+      "candidates": 84,
+      "relevant": 7,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 2,
+        "wasted": 8,
+        "precision": 0.2,
+        "recallAtK": 0.2857142857142857
+      },
+      "rankedParsed": {
+        "k": 7,
+        "relevantInTopK": 7,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 7,
+        "relevantInTopK": 7,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 7,
+        "relevantInTopK": 7,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c24",
+      "icp": "Sales directors at manufacturing companies in Brazil",
+      "candidates": 126,
+      "relevant": 7,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 0,
+        "wasted": 10,
+        "precision": 0,
+        "recallAtK": 0
+      },
+      "rankedParsed": {
+        "k": 10,
+        "relevantInTopK": 7,
+        "wasted": 3,
+        "precision": 0.7,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 10,
+        "relevantInTopK": 7,
+        "wasted": 3,
+        "precision": 0.7,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 6,
+        "relevantInTopK": 6,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 0.8571428571428571
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c25",
+      "icp": "Founders and CTOs of fintech startups in the UK, excluding recruiters",
+      "candidates": 183,
+      "relevant": 12,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 2,
+        "wasted": 8,
+        "precision": 0.2,
+        "recallAtK": 0.2
+      },
+      "rankedParsed": {
+        "k": 10,
+        "relevantInTopK": 10,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 10,
+        "relevantInTopK": 10,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 7,
+        "relevantInTopK": 7,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 0.7
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c26",
+      "icp": "Marketing managers at SaaS companies, ideally in Germany",
+      "candidates": 146,
+      "relevant": 11,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 0,
+        "wasted": 10,
+        "precision": 0,
+        "recallAtK": 0
+      },
+      "rankedParsed": {
+        "k": 10,
+        "relevantInTopK": 10,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 10,
+        "relevantInTopK": 10,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 10,
+        "relevantInTopK": 10,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c27",
+      "icp": "CFOs at companies with 1000-5000 employees in the United States",
+      "candidates": 92,
+      "relevant": 7,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 0,
+        "wasted": 10,
+        "precision": 0,
+        "recallAtK": 0
+      },
+      "rankedParsed": {
+        "k": 7,
+        "relevantInTopK": 7,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 7,
+        "relevantInTopK": 7,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 7,
+        "relevantInTopK": 7,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c28",
+      "icp": "Heads of Sales in San Francisco",
+      "candidates": 63,
+      "relevant": 9,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 3,
+        "wasted": 7,
+        "precision": 0.3,
+        "recallAtK": 0.3333333333333333
+      },
+      "rankedParsed": {
+        "k": 10,
+        "relevantInTopK": 8,
+        "wasted": 2,
+        "precision": 0.8,
+        "recallAtK": 0.8888888888888888
+      },
+      "rankedOracle": {
+        "k": 10,
+        "relevantInTopK": 8,
+        "wasted": 2,
+        "precision": 0.8,
+        "recallAtK": 0.8888888888888888
+      },
+      "previewsParsed": {
+        "k": 10,
+        "relevantInTopK": 8,
+        "wasted": 2,
+        "precision": 0.8,
+        "recallAtK": 0.8888888888888888
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c29",
+      "icp": "Operations managers at logistics companies in India, excluding Mumbai",
+      "candidates": 128,
+      "relevant": 6,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 2,
+        "wasted": 8,
+        "precision": 0.2,
+        "recallAtK": 0.3333333333333333
+      },
+      "rankedParsed": {
+        "k": 6,
+        "relevantInTopK": 6,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 6,
+        "relevantInTopK": 6,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 6,
+        "relevantInTopK": 6,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c30",
+      "icp": "CEOs at SaaS companies in the DACH region",
+      "candidates": 236,
+      "relevant": 6,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 0,
+        "wasted": 10,
+        "precision": 0,
+        "recallAtK": 0
+      },
+      "rankedParsed": {
+        "k": 10,
+        "relevantInTopK": 6,
+        "wasted": 4,
+        "precision": 0.6,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 10,
+        "relevantInTopK": 6,
+        "wasted": 4,
+        "precision": 0.6,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 6,
+        "relevantInTopK": 6,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c31",
+      "icp": "VPs of Sales in Europe excluding the United Kingdom",
+      "candidates": 325,
+      "relevant": 19,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 0,
+        "wasted": 10,
+        "precision": 0,
+        "recallAtK": 0
+      },
+      "rankedParsed": {
+        "k": 10,
+        "relevantInTopK": 10,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 10,
+        "relevantInTopK": 10,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 10,
+        "relevantInTopK": 10,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c32",
+      "icp": "Financial controllers at manufacturing companies in Germany",
+      "candidates": 103,
+      "relevant": 6,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 0,
+        "wasted": 10,
+        "precision": 0,
+        "recallAtK": 0
+      },
+      "rankedParsed": {
+        "k": 7,
+        "relevantInTopK": 6,
+        "wasted": 1,
+        "precision": 0.8571428571428571,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 7,
+        "relevantInTopK": 6,
+        "wasted": 1,
+        "precision": 0.8571428571428571,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 6,
+        "relevantInTopK": 6,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c33",
+      "icp": "Heads of People at companies with fewer than 200 employees in Canada",
+      "candidates": 81,
+      "relevant": 6,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 1,
+        "wasted": 9,
+        "precision": 0.1,
+        "recallAtK": 0.16666666666666666
+      },
+      "rankedParsed": {
+        "k": 6,
+        "relevantInTopK": 6,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 6,
+        "relevantInTopK": 6,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 6,
+        "relevantInTopK": 6,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c34",
+      "icp": "SDRs at SaaS companies in the US",
+      "candidates": 191,
+      "relevant": 8,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 1,
+        "wasted": 9,
+        "precision": 0.1,
+        "recallAtK": 0.125
+      },
+      "rankedParsed": {
+        "k": 10,
+        "relevantInTopK": 8,
+        "wasted": 2,
+        "precision": 0.8,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 10,
+        "relevantInTopK": 8,
+        "wasted": 2,
+        "precision": 0.8,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 5,
+        "relevantInTopK": 3,
+        "wasted": 2,
+        "precision": 0.6,
+        "recallAtK": 0.375
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c35",
+      "icp": "CMOs at cybersecurity companies with at least 200 employees",
+      "candidates": 79,
+      "relevant": 6,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 0,
+        "wasted": 10,
+        "precision": 0,
+        "recallAtK": 0
+      },
+      "rankedParsed": {
+        "k": 10,
+        "relevantInTopK": 4,
+        "wasted": 6,
+        "precision": 0.4,
+        "recallAtK": 0.6666666666666666
+      },
+      "rankedOracle": {
+        "k": 10,
+        "relevantInTopK": 4,
+        "wasted": 6,
+        "precision": 0.4,
+        "recallAtK": 0.6666666666666666
+      },
+      "previewsParsed": {
+        "k": 6,
+        "relevantInTopK": 3,
+        "wasted": 3,
+        "precision": 0.5,
+        "recallAtK": 0.5
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c36",
+      "icp": "Founders in Spain excluding marketing agencies",
+      "candidates": 65,
+      "relevant": 6,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 1,
+        "wasted": 9,
+        "precision": 0.1,
+        "recallAtK": 0.16666666666666666
+      },
+      "rankedParsed": {
+        "k": 10,
+        "relevantInTopK": 6,
+        "wasted": 4,
+        "precision": 0.6,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 10,
+        "relevantInTopK": 6,
+        "wasted": 4,
+        "precision": 0.6,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 7,
+        "relevantInTopK": 5,
+        "wasted": 2,
+        "precision": 0.7142857142857143,
+        "recallAtK": 0.8333333333333334
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c37",
+      "icp": "Directors of Customer Success at healthcare companies in the UK",
+      "candidates": 138,
+      "relevant": 6,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 1,
+        "wasted": 9,
+        "precision": 0.1,
+        "recallAtK": 0.16666666666666666
+      },
+      "rankedParsed": {
+        "k": 6,
+        "relevantInTopK": 6,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 6,
+        "relevantInTopK": 6,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 6,
+        "relevantInTopK": 6,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c38",
+      "icp": "CTOs at edtech companies in India with up to 50 employees",
+      "candidates": 125,
+      "relevant": 7,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 0,
+        "wasted": 10,
+        "precision": 0,
+        "recallAtK": 0
+      },
+      "rankedParsed": {
+        "k": 8,
+        "relevantInTopK": 7,
+        "wasted": 1,
+        "precision": 0.875,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 8,
+        "relevantInTopK": 7,
+        "wasted": 1,
+        "precision": 0.875,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 3,
+        "relevantInTopK": 3,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 0.42857142857142855
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c39",
+      "icp": "Heads of Marketing at fintech companies in Singapore or Australia",
+      "candidates": 154,
+      "relevant": 6,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 1,
+        "wasted": 9,
+        "precision": 0.1,
+        "recallAtK": 0.16666666666666666
+      },
+      "rankedParsed": {
+        "k": 10,
+        "relevantInTopK": 6,
+        "wasted": 4,
+        "precision": 0.6,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 10,
+        "relevantInTopK": 6,
+        "wasted": 4,
+        "precision": 0.6,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 2,
+        "relevantInTopK": 2,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 0.3333333333333333
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    },
+    {
+      "id": "c40",
+      "icp": "Chief Operating Officers at e-commerce companies in Canada, not including agencies",
+      "candidates": 136,
+      "relevant": 6,
+      "violations": [],
+      "unranked": {
+        "k": 10,
+        "relevantInTopK": 1,
+        "wasted": 9,
+        "precision": 0.1,
+        "recallAtK": 0.16666666666666666
+      },
+      "rankedParsed": {
+        "k": 6,
+        "relevantInTopK": 6,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "rankedOracle": {
+        "k": 6,
+        "relevantInTopK": 6,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 1
+      },
+      "previewsParsed": {
+        "k": 5,
+        "relevantInTopK": 5,
+        "wasted": 0,
+        "precision": 1,
+        "recallAtK": 0.8333333333333334
+      },
+      "droppedRelevantParsed": 0,
+      "droppedRelevantOracle": 0
+    }
+  ]
+}

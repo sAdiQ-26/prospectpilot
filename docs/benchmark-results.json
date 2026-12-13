@@ -1,0 +1,3663 @@
+{
+  "summary": {
+    "cases": 40,
+    "poolRows": 640,
+    "relevantTotal": 327,
+    "budgets": {
+      "unrestricted": {
+        "candidateLimit": "all candidates",
+        "casesTruncated": 0,
+        "retrieved": 5439,
+        "relevantRetrieved": 327,
+        "relevantDisqualified": 0,
+        "lists": {
+          "unranked": {
+            "shown": 400,
+            "relevant": 38,
+            "pooledPrecision": 0.095,
+            "meanPrecision": 0.09500000000000003,
+            "recallAt10": 0.11849015922158339,
+            "normalizedRecallAt10": 0.12869047619047622,
+            "casesWith5Shown": 40,
+            "casesWith5Relevant": 1
+          },
+          "filterOnly": {
+            "shown": 350,
+            "relevant": 245,
+            "pooledPrecision": 0.7,
+            "meanPrecision": 0.729950396825397,
+            "recallAt10": 0.8396645859300659,
+            "normalizedRecallAt10": 0.8819642857142858,
+            "casesWith5Shown": 40,
+            "casesWith5Relevant": 37
+          },
+          "ranked": {
+            "shown": 350,
+            "relevant": 285,
+            "pooledPrecision": 0.8142857142857143,
+            "meanPrecision": 0.829950396825397,
+            "recallAt10": 0.93815370645866,
+            "normalizedRecallAt10": 0.9958333333333333,
+            "casesWith5Shown": 40,
+            "casesWith5Relevant": 40
+          },
+          "previewsFilterOnly": {
+            "shown": 201,
+            "relevant": 201,
+            "pooledPrecision": 1,
+            "meanPrecision": 0.95,
+            "recallAt10": 0.651605185535139,
+            "normalizedRecallAt10": 0.6938789682539682,
+            "casesWith5Shown": 24,
+            "casesWith5Relevant": 24
+          },
+          "previewsRanked": {
+            "shown": 201,
+            "relevant": 201,
+            "pooledPrecision": 1,
+            "meanPrecision": 0.95,
+            "recallAt10": 0.651605185535139,
+            "normalizedRecallAt10": 0.6938789682539682,
+            "casesWith5Shown": 24,
+            "casesWith5Relevant": 24
+          }
+        }
+      },
+      "default": {
+        "candidateLimit": 40,
+        "casesTruncated": 39,
+        "retrieved": 1600,
+        "relevantRetrieved": 132,
+        "relevantDisqualified": 0,
+        "lists": {
+          "unranked": {
+            "shown": 400,
+            "relevant": 38,
+            "pooledPrecision": 0.095,
+            "meanPrecision": 0.09500000000000003,
+            "recallAt10": 0.11849015922158339,
+            "normalizedRecallAt10": 0.12869047619047622,
+            "casesWith5Shown": 40,
+            "casesWith5Relevant": 1
+          },
+          "filterOnly": {
+            "shown": 176,
+            "relevant": 124,
+            "pooledPrecision": 0.7045454545454546,
+            "meanPrecision": 0.6993055555555557,
+            "recallAt10": 0.4145912491790975,
+            "normalizedRecallAt10": 0.43895833333333334,
+            "casesWith5Shown": 14,
+            "casesWith5Relevant": 9
+          },
+          "ranked": {
+            "shown": 176,
+            "relevant": 124,
+            "pooledPrecision": 0.7045454545454546,
+            "meanPrecision": 0.6993055555555557,
+            "recallAt10": 0.4145912491790975,
+            "normalizedRecallAt10": 0.43895833333333334,
+            "casesWith5Shown": 14,
+            "casesWith5Relevant": 9
+          },
+          "previewsFilterOnly": {
+            "shown": 85,
+            "relevant": 85,
+            "pooledPrecision": 1,
+            "meanPrecision": 0.775,
+            "recallAt10": 0.2835396618775102,
+            "normalizedRecallAt10": 0.29790674603174605,
+            "casesWith5Shown": 3,
+            "casesWith5Relevant": 3
+          },
+          "previewsRanked": {
+            "shown": 85,
+            "relevant": 85,
+            "pooledPrecision": 1,
+            "meanPrecision": 0.775,
+            "recallAt10": 0.2835396618775102,
+            "normalizedRecallAt10": 0.29790674603174605,
+            "casesWith5Shown": 3,
+            "casesWith5Relevant": 3
+          }
+        }
+      }
+    },
+    "oracleUnrestricted": {
+      "ranked": {
+        "shown": 350,
+        "relevant": 285,
+        "pooledPrecision": 0.8142857142857143,
+        "meanPrecision": 0.829950396825397,
+        "recallAt10": 0.93815370645866,
+        "normalizedRecallAt10": 0.9958333333333333,
+        "casesWith5Shown": 40,
+        "casesWith5Relevant": 40
+      },
+      "previewsRanked": {
+        "shown": 201,
+        "relevant": 201,
+        "pooledPrecision": 1,
+        "meanPrecision": 0.95,
+        "recallAt10": 0.651605185535139,
+        "normalizedRecallAt10": 0.6938789682539682,
+        "casesWith5Shown": 24,
+        "casesWith5Relevant": 24
+      },
+      "relevantDisqualified": 0
+    },
+    "extraction": {
+      "parser": "rule-based (via runSearch, no API key)",
+      "microPrecision": 1,
+      "microRecall": 1,
+      "casesWithHardConstraintViolation": 0,
+      "fields": {
+        "jobTitles": {
+          "tp": 42,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "industries": {
+          "tp": 28,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "locations": {
+          "tp": 36,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "keywords": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "excludeTitles": {
+          "tp": 2,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "excludeIndustries": {
+          "tp": 4,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "excludeLocations": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "preferred": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        },
+        "employeeBounds": {
+          "tp": 18,
+          "fp": 0,
+          "fn": 0,
+          "precision": 1,
+          "recall": 1
+        }
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "c01",
+      "icp": "CFOs at fintech companies in India",
+      "candidates": 144,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 144,
+          "relevantTotal": 6,
+          "relevantRetrieved": 6,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 6,
+            "relevant": 6
+          },
+          "ranked": {
+            "shown": 6,
+            "relevant": 6
+          },
+          "previewsFilterOnly": {
+            "shown": 3,
+            "relevant": 3
+          },
+          "previewsRanked": {
+            "shown": 3,
+            "relevant": 3
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 6,
+          "relevantRetrieved": 3,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 3,
+            "relevant": 3
+          },
+          "ranked": {
+            "shown": 3,
+            "relevant": 3
+          },
+          "previewsFilterOnly": {
+            "shown": 1,
+            "relevant": 1
+          },
+          "previewsRanked": {
+            "shown": 1,
+            "relevant": 1
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 144,
+        "relevantTotal": 6,
+        "relevantRetrieved": 6,
+        "unranked": {
+          "shown": 10,
+          "relevant": 0
+        },
+        "filterOnly": {
+          "shown": 6,
+          "relevant": 6
+        },
+        "ranked": {
+          "shown": 6,
+          "relevant": 6
+        },
+        "previewsFilterOnly": {
+          "shown": 3,
+          "relevant": 3
+        },
+        "previewsRanked": {
+          "shown": 3,
+          "relevant": 3
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c02",
+      "icp": "Founders in India excluding agencies and recruiters",
+      "candidates": 105,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 105,
+          "relevantTotal": 7,
+          "relevantRetrieved": 7,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 10,
+            "relevant": 6
+          },
+          "ranked": {
+            "shown": 10,
+            "relevant": 7
+          },
+          "previewsFilterOnly": {
+            "shown": 6,
+            "relevant": 6
+          },
+          "previewsRanked": {
+            "shown": 6,
+            "relevant": 6
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 7,
+          "relevantRetrieved": 5,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 6,
+            "relevant": 5
+          },
+          "ranked": {
+            "shown": 6,
+            "relevant": 5
+          },
+          "previewsFilterOnly": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "previewsRanked": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 105,
+        "relevantTotal": 7,
+        "relevantRetrieved": 7,
+        "unranked": {
+          "shown": 10,
+          "relevant": 0
+        },
+        "filterOnly": {
+          "shown": 10,
+          "relevant": 6
+        },
+        "ranked": {
+          "shown": 10,
+          "relevant": 7
+        },
+        "previewsFilterOnly": {
+          "shown": 6,
+          "relevant": 6
+        },
+        "previewsRanked": {
+          "shown": 6,
+          "relevant": 6
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c03",
+      "icp": "CTOs in Berlin",
+      "candidates": 52,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 52,
+          "relevantTotal": 6,
+          "relevantRetrieved": 6,
+          "unranked": {
+            "shown": 10,
+            "relevant": 2
+          },
+          "filterOnly": {
+            "shown": 9,
+            "relevant": 6
+          },
+          "ranked": {
+            "shown": 9,
+            "relevant": 6
+          },
+          "previewsFilterOnly": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "previewsRanked": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 6,
+          "relevantRetrieved": 6,
+          "unranked": {
+            "shown": 10,
+            "relevant": 2
+          },
+          "filterOnly": {
+            "shown": 9,
+            "relevant": 6
+          },
+          "ranked": {
+            "shown": 9,
+            "relevant": 6
+          },
+          "previewsFilterOnly": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "previewsRanked": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 52,
+        "relevantTotal": 6,
+        "relevantRetrieved": 6,
+        "unranked": {
+          "shown": 10,
+          "relevant": 2
+        },
+        "filterOnly": {
+          "shown": 9,
+          "relevant": 6
+        },
+        "ranked": {
+          "shown": 9,
+          "relevant": 6
+        },
+        "previewsFilterOnly": {
+          "shown": 4,
+          "relevant": 4
+        },
+        "previewsRanked": {
+          "shown": 4,
+          "relevant": 4
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c04",
+      "icp": "VP of Sales at SaaS companies in the US only",
+      "candidates": 184,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 184,
+          "relevantTotal": 8,
+          "relevantRetrieved": 8,
+          "unranked": {
+            "shown": 10,
+            "relevant": 1
+          },
+          "filterOnly": {
+            "shown": 10,
+            "relevant": 5
+          },
+          "ranked": {
+            "shown": 10,
+            "relevant": 8
+          },
+          "previewsFilterOnly": {
+            "shown": 6,
+            "relevant": 6
+          },
+          "previewsRanked": {
+            "shown": 6,
+            "relevant": 6
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 8,
+          "relevantRetrieved": 2,
+          "unranked": {
+            "shown": 10,
+            "relevant": 1
+          },
+          "filterOnly": {
+            "shown": 5,
+            "relevant": 2
+          },
+          "ranked": {
+            "shown": 5,
+            "relevant": 2
+          },
+          "previewsFilterOnly": {
+            "shown": 2,
+            "relevant": 2
+          },
+          "previewsRanked": {
+            "shown": 2,
+            "relevant": 2
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 184,
+        "relevantTotal": 8,
+        "relevantRetrieved": 8,
+        "unranked": {
+          "shown": 10,
+          "relevant": 1
+        },
+        "filterOnly": {
+          "shown": 10,
+          "relevant": 5
+        },
+        "ranked": {
+          "shown": 10,
+          "relevant": 8
+        },
+        "previewsFilterOnly": {
+          "shown": 6,
+          "relevant": 6
+        },
+        "previewsRanked": {
+          "shown": 6,
+          "relevant": 6
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c05",
+      "icp": "HR directors at companies with under 51 employees",
+      "candidates": 40,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 40,
+          "relevantTotal": 17,
+          "relevantRetrieved": 17,
+          "unranked": {
+            "shown": 10,
+            "relevant": 5
+          },
+          "filterOnly": {
+            "shown": 10,
+            "relevant": 10
+          },
+          "ranked": {
+            "shown": 10,
+            "relevant": 10
+          },
+          "previewsFilterOnly": {
+            "shown": 10,
+            "relevant": 10
+          },
+          "previewsRanked": {
+            "shown": 10,
+            "relevant": 10
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 17,
+          "relevantRetrieved": 17,
+          "unranked": {
+            "shown": 10,
+            "relevant": 5
+          },
+          "filterOnly": {
+            "shown": 10,
+            "relevant": 10
+          },
+          "ranked": {
+            "shown": 10,
+            "relevant": 10
+          },
+          "previewsFilterOnly": {
+            "shown": 10,
+            "relevant": 10
+          },
+          "previewsRanked": {
+            "shown": 10,
+            "relevant": 10
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 40,
+        "relevantTotal": 17,
+        "relevantRetrieved": 17,
+        "unranked": {
+          "shown": 10,
+          "relevant": 5
+        },
+        "filterOnly": {
+          "shown": 10,
+          "relevant": 10
+        },
+        "ranked": {
+          "shown": 10,
+          "relevant": 10
+        },
+        "previewsFilterOnly": {
+          "shown": 10,
+          "relevant": 10
+        },
+        "previewsRanked": {
+          "shown": 10,
+          "relevant": 10
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c06",
+      "icp": "Heads of Sales at 50-500 person SaaS companies",
+      "candidates": 158,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 158,
+          "relevantTotal": 12,
+          "relevantRetrieved": 12,
+          "unranked": {
+            "shown": 10,
+            "relevant": 1
+          },
+          "filterOnly": {
+            "shown": 10,
+            "relevant": 3
+          },
+          "ranked": {
+            "shown": 10,
+            "relevant": 10
+          },
+          "previewsFilterOnly": {
+            "shown": 9,
+            "relevant": 9
+          },
+          "previewsRanked": {
+            "shown": 9,
+            "relevant": 9
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 12,
+          "relevantRetrieved": 1,
+          "unranked": {
+            "shown": 10,
+            "relevant": 1
+          },
+          "filterOnly": {
+            "shown": 7,
+            "relevant": 1
+          },
+          "ranked": {
+            "shown": 7,
+            "relevant": 1
+          },
+          "previewsFilterOnly": {
+            "shown": 1,
+            "relevant": 1
+          },
+          "previewsRanked": {
+            "shown": 1,
+            "relevant": 1
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 158,
+        "relevantTotal": 12,
+        "relevantRetrieved": 12,
+        "unranked": {
+          "shown": 10,
+          "relevant": 1
+        },
+        "filterOnly": {
+          "shown": 10,
+          "relevant": 3
+        },
+        "ranked": {
+          "shown": 10,
+          "relevant": 10
+        },
+        "previewsFilterOnly": {
+          "shown": 9,
+          "relevant": 9
+        },
+        "previewsRanked": {
+          "shown": 9,
+          "relevant": 9
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c07",
+      "icp": "Marketing managers in Europe excluding Germany",
+      "candidates": 317,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 317,
+          "relevantTotal": 19,
+          "relevantRetrieved": 19,
+          "unranked": {
+            "shown": 10,
+            "relevant": 1
+          },
+          "filterOnly": {
+            "shown": 10,
+            "relevant": 8
+          },
+          "ranked": {
+            "shown": 10,
+            "relevant": 10
+          },
+          "previewsFilterOnly": {
+            "shown": 10,
+            "relevant": 10
+          },
+          "previewsRanked": {
+            "shown": 10,
+            "relevant": 10
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 19,
+          "relevantRetrieved": 2,
+          "unranked": {
+            "shown": 10,
+            "relevant": 1
+          },
+          "filterOnly": {
+            "shown": 3,
+            "relevant": 2
+          },
+          "ranked": {
+            "shown": 3,
+            "relevant": 2
+          },
+          "previewsFilterOnly": {
+            "shown": 2,
+            "relevant": 2
+          },
+          "previewsRanked": {
+            "shown": 2,
+            "relevant": 2
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 317,
+        "relevantTotal": 19,
+        "relevantRetrieved": 19,
+        "unranked": {
+          "shown": 10,
+          "relevant": 1
+        },
+        "filterOnly": {
+          "shown": 10,
+          "relevant": 8
+        },
+        "ranked": {
+          "shown": 10,
+          "relevant": 10
+        },
+        "previewsFilterOnly": {
+          "shown": 10,
+          "relevant": 10
+        },
+        "previewsRanked": {
+          "shown": 10,
+          "relevant": 10
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c08",
+      "icp": "VP Sales at B2B SaaS companies using HubSpot",
+      "candidates": 147,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 147,
+          "relevantTotal": 21,
+          "relevantRetrieved": 21,
+          "unranked": {
+            "shown": 10,
+            "relevant": 2
+          },
+          "filterOnly": {
+            "shown": 10,
+            "relevant": 7
+          },
+          "ranked": {
+            "shown": 10,
+            "relevant": 10
+          },
+          "previewsFilterOnly": {
+            "shown": 0,
+            "relevant": 0
+          },
+          "previewsRanked": {
+            "shown": 0,
+            "relevant": 0
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 21,
+          "relevantRetrieved": 8,
+          "unranked": {
+            "shown": 10,
+            "relevant": 2
+          },
+          "filterOnly": {
+            "shown": 10,
+            "relevant": 7
+          },
+          "ranked": {
+            "shown": 10,
+            "relevant": 7
+          },
+          "previewsFilterOnly": {
+            "shown": 0,
+            "relevant": 0
+          },
+          "previewsRanked": {
+            "shown": 0,
+            "relevant": 0
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 147,
+        "relevantTotal": 21,
+        "relevantRetrieved": 21,
+        "unranked": {
+          "shown": 10,
+          "relevant": 2
+        },
+        "filterOnly": {
+          "shown": 10,
+          "relevant": 7
+        },
+        "ranked": {
+          "shown": 10,
+          "relevant": 10
+        },
+        "previewsFilterOnly": {
+          "shown": 0,
+          "relevant": 0
+        },
+        "previewsRanked": {
+          "shown": 0,
+          "relevant": 0
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c09",
+      "icp": "VPs and Heads of Sales at B2B SaaS companies with 50-500 employees in the United States, excluding agencies",
+      "candidates": 207,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 207,
+          "relevantTotal": 7,
+          "relevantRetrieved": 7,
+          "unranked": {
+            "shown": 10,
+            "relevant": 2
+          },
+          "filterOnly": {
+            "shown": 10,
+            "relevant": 5
+          },
+          "ranked": {
+            "shown": 10,
+            "relevant": 7
+          },
+          "previewsFilterOnly": {
+            "shown": 5,
+            "relevant": 5
+          },
+          "previewsRanked": {
+            "shown": 5,
+            "relevant": 5
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 7,
+          "relevantRetrieved": 2,
+          "unranked": {
+            "shown": 10,
+            "relevant": 2
+          },
+          "filterOnly": {
+            "shown": 4,
+            "relevant": 2
+          },
+          "ranked": {
+            "shown": 4,
+            "relevant": 2
+          },
+          "previewsFilterOnly": {
+            "shown": 1,
+            "relevant": 1
+          },
+          "previewsRanked": {
+            "shown": 1,
+            "relevant": 1
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 207,
+        "relevantTotal": 7,
+        "relevantRetrieved": 7,
+        "unranked": {
+          "shown": 10,
+          "relevant": 2
+        },
+        "filterOnly": {
+          "shown": 10,
+          "relevant": 5
+        },
+        "ranked": {
+          "shown": 10,
+          "relevant": 7
+        },
+        "previewsFilterOnly": {
+          "shown": 5,
+          "relevant": 5
+        },
+        "previewsRanked": {
+          "shown": 5,
+          "relevant": 5
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c10",
+      "icp": "CEOs of e-commerce companies in the UK",
+      "candidates": 177,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 177,
+          "relevantTotal": 6,
+          "relevantRetrieved": 6,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 10,
+            "relevant": 4
+          },
+          "ranked": {
+            "shown": 10,
+            "relevant": 6
+          },
+          "previewsFilterOnly": {
+            "shown": 5,
+            "relevant": 5
+          },
+          "previewsRanked": {
+            "shown": 5,
+            "relevant": 5
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 6,
+          "relevantRetrieved": 3,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 3,
+            "relevant": 3
+          },
+          "ranked": {
+            "shown": 3,
+            "relevant": 3
+          },
+          "previewsFilterOnly": {
+            "shown": 3,
+            "relevant": 3
+          },
+          "previewsRanked": {
+            "shown": 3,
+            "relevant": 3
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 177,
+        "relevantTotal": 6,
+        "relevantRetrieved": 6,
+        "unranked": {
+          "shown": 10,
+          "relevant": 0
+        },
+        "filterOnly": {
+          "shown": 10,
+          "relevant": 4
+        },
+        "ranked": {
+          "shown": 10,
+          "relevant": 6
+        },
+        "previewsFilterOnly": {
+          "shown": 5,
+          "relevant": 5
+        },
+        "previewsRanked": {
+          "shown": 5,
+          "relevant": 5
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c11",
+      "icp": "Heads of Marketing at healthcare companies with over 1000 employees",
+      "candidates": 77,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 77,
+          "relevantTotal": 6,
+          "relevantRetrieved": 6,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 7,
+            "relevant": 6
+          },
+          "ranked": {
+            "shown": 7,
+            "relevant": 6
+          },
+          "previewsFilterOnly": {
+            "shown": 5,
+            "relevant": 5
+          },
+          "previewsRanked": {
+            "shown": 5,
+            "relevant": 5
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 6,
+          "relevantRetrieved": 3,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 4,
+            "relevant": 3
+          },
+          "ranked": {
+            "shown": 4,
+            "relevant": 3
+          },
+          "previewsFilterOnly": {
+            "shown": 2,
+            "relevant": 2
+          },
+          "previewsRanked": {
+            "shown": 2,
+            "relevant": 2
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 77,
+        "relevantTotal": 6,
+        "relevantRetrieved": 6,
+        "unranked": {
+          "shown": 10,
+          "relevant": 0
+        },
+        "filterOnly": {
+          "shown": 7,
+          "relevant": 6
+        },
+        "ranked": {
+          "shown": 7,
+          "relevant": 6
+        },
+        "previewsFilterOnly": {
+          "shown": 5,
+          "relevant": 5
+        },
+        "previewsRanked": {
+          "shown": 5,
+          "relevant": 5
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c12",
+      "icp": "Engineering managers at cybersecurity companies in Canada",
+      "candidates": 109,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 109,
+          "relevantTotal": 6,
+          "relevantRetrieved": 6,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 10,
+            "relevant": 6
+          },
+          "ranked": {
+            "shown": 10,
+            "relevant": 6
+          },
+          "previewsFilterOnly": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "previewsRanked": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 6,
+          "relevantRetrieved": 1,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 3,
+            "relevant": 1
+          },
+          "ranked": {
+            "shown": 3,
+            "relevant": 1
+          },
+          "previewsFilterOnly": {
+            "shown": 1,
+            "relevant": 1
+          },
+          "previewsRanked": {
+            "shown": 1,
+            "relevant": 1
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 109,
+        "relevantTotal": 6,
+        "relevantRetrieved": 6,
+        "unranked": {
+          "shown": 10,
+          "relevant": 0
+        },
+        "filterOnly": {
+          "shown": 10,
+          "relevant": 6
+        },
+        "ranked": {
+          "shown": 10,
+          "relevant": 6
+        },
+        "previewsFilterOnly": {
+          "shown": 4,
+          "relevant": 4
+        },
+        "previewsRanked": {
+          "shown": 4,
+          "relevant": 4
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c13",
+      "icp": "CMOs at SaaS companies in Australia",
+      "candidates": 178,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 178,
+          "relevantTotal": 6,
+          "relevantRetrieved": 6,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 10,
+            "relevant": 6
+          },
+          "ranked": {
+            "shown": 10,
+            "relevant": 6
+          },
+          "previewsFilterOnly": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "previewsRanked": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 6,
+          "relevantRetrieved": 1,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 3,
+            "relevant": 1
+          },
+          "ranked": {
+            "shown": 3,
+            "relevant": 1
+          },
+          "previewsFilterOnly": {
+            "shown": 0,
+            "relevant": 0
+          },
+          "previewsRanked": {
+            "shown": 0,
+            "relevant": 0
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 178,
+        "relevantTotal": 6,
+        "relevantRetrieved": 6,
+        "unranked": {
+          "shown": 10,
+          "relevant": 0
+        },
+        "filterOnly": {
+          "shown": 10,
+          "relevant": 6
+        },
+        "ranked": {
+          "shown": 10,
+          "relevant": 6
+        },
+        "previewsFilterOnly": {
+          "shown": 4,
+          "relevant": 4
+        },
+        "previewsRanked": {
+          "shown": 4,
+          "relevant": 4
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c14",
+      "icp": "Founders of fintech startups in Singapore",
+      "candidates": 117,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 117,
+          "relevantTotal": 6,
+          "relevantRetrieved": 6,
+          "unranked": {
+            "shown": 10,
+            "relevant": 3
+          },
+          "filterOnly": {
+            "shown": 10,
+            "relevant": 6
+          },
+          "ranked": {
+            "shown": 10,
+            "relevant": 6
+          },
+          "previewsFilterOnly": {
+            "shown": 0,
+            "relevant": 0
+          },
+          "previewsRanked": {
+            "shown": 0,
+            "relevant": 0
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 6,
+          "relevantRetrieved": 4,
+          "unranked": {
+            "shown": 10,
+            "relevant": 3
+          },
+          "filterOnly": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "ranked": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "previewsFilterOnly": {
+            "shown": 0,
+            "relevant": 0
+          },
+          "previewsRanked": {
+            "shown": 0,
+            "relevant": 0
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 117,
+        "relevantTotal": 6,
+        "relevantRetrieved": 6,
+        "unranked": {
+          "shown": 10,
+          "relevant": 3
+        },
+        "filterOnly": {
+          "shown": 10,
+          "relevant": 6
+        },
+        "ranked": {
+          "shown": 10,
+          "relevant": 6
+        },
+        "previewsFilterOnly": {
+          "shown": 0,
+          "relevant": 0
+        },
+        "previewsRanked": {
+          "shown": 0,
+          "relevant": 0
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c15",
+      "icp": "Recruiters at staffing agencies in the United Kingdom",
+      "candidates": 126,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 126,
+          "relevantTotal": 7,
+          "relevantRetrieved": 7,
+          "unranked": {
+            "shown": 10,
+            "relevant": 1
+          },
+          "filterOnly": {
+            "shown": 9,
+            "relevant": 7
+          },
+          "ranked": {
+            "shown": 9,
+            "relevant": 7
+          },
+          "previewsFilterOnly": {
+            "shown": 7,
+            "relevant": 7
+          },
+          "previewsRanked": {
+            "shown": 7,
+            "relevant": 7
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 7,
+          "relevantRetrieved": 2,
+          "unranked": {
+            "shown": 10,
+            "relevant": 1
+          },
+          "filterOnly": {
+            "shown": 3,
+            "relevant": 2
+          },
+          "ranked": {
+            "shown": 3,
+            "relevant": 2
+          },
+          "previewsFilterOnly": {
+            "shown": 2,
+            "relevant": 2
+          },
+          "previewsRanked": {
+            "shown": 2,
+            "relevant": 2
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 126,
+        "relevantTotal": 7,
+        "relevantRetrieved": 7,
+        "unranked": {
+          "shown": 10,
+          "relevant": 1
+        },
+        "filterOnly": {
+          "shown": 9,
+          "relevant": 7
+        },
+        "ranked": {
+          "shown": 9,
+          "relevant": 7
+        },
+        "previewsFilterOnly": {
+          "shown": 7,
+          "relevant": 7
+        },
+        "previewsRanked": {
+          "shown": 7,
+          "relevant": 7
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c16",
+      "icp": "Account Executives at SaaS companies in Germany with 51-200 employees",
+      "candidates": 172,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 172,
+          "relevantTotal": 6,
+          "relevantRetrieved": 6,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 8,
+            "relevant": 6
+          },
+          "ranked": {
+            "shown": 8,
+            "relevant": 6
+          },
+          "previewsFilterOnly": {
+            "shown": 5,
+            "relevant": 5
+          },
+          "previewsRanked": {
+            "shown": 5,
+            "relevant": 5
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 6,
+          "relevantRetrieved": 2,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 3,
+            "relevant": 2
+          },
+          "ranked": {
+            "shown": 3,
+            "relevant": 2
+          },
+          "previewsFilterOnly": {
+            "shown": 1,
+            "relevant": 1
+          },
+          "previewsRanked": {
+            "shown": 1,
+            "relevant": 1
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 172,
+        "relevantTotal": 6,
+        "relevantRetrieved": 6,
+        "unranked": {
+          "shown": 10,
+          "relevant": 0
+        },
+        "filterOnly": {
+          "shown": 8,
+          "relevant": 6
+        },
+        "ranked": {
+          "shown": 8,
+          "relevant": 6
+        },
+        "previewsFilterOnly": {
+          "shown": 5,
+          "relevant": 5
+        },
+        "previewsRanked": {
+          "shown": 5,
+          "relevant": 5
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c17",
+      "icp": "COOs at logistics companies in the Netherlands",
+      "candidates": 88,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 88,
+          "relevantTotal": 6,
+          "relevantRetrieved": 6,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 6,
+            "relevant": 6
+          },
+          "ranked": {
+            "shown": 6,
+            "relevant": 6
+          },
+          "previewsFilterOnly": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "previewsRanked": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 6,
+          "relevantRetrieved": 0,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 0,
+            "relevant": 0
+          },
+          "ranked": {
+            "shown": 0,
+            "relevant": 0
+          },
+          "previewsFilterOnly": {
+            "shown": 0,
+            "relevant": 0
+          },
+          "previewsRanked": {
+            "shown": 0,
+            "relevant": 0
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 88,
+        "relevantTotal": 6,
+        "relevantRetrieved": 6,
+        "unranked": {
+          "shown": 10,
+          "relevant": 0
+        },
+        "filterOnly": {
+          "shown": 6,
+          "relevant": 6
+        },
+        "ranked": {
+          "shown": 6,
+          "relevant": 6
+        },
+        "previewsFilterOnly": {
+          "shown": 4,
+          "relevant": 4
+        },
+        "previewsRanked": {
+          "shown": 4,
+          "relevant": 4
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c18",
+      "icp": "Heads of Customer Success at SaaS companies in North America",
+      "candidates": 219,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 219,
+          "relevantTotal": 6,
+          "relevantRetrieved": 6,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 7,
+            "relevant": 6
+          },
+          "ranked": {
+            "shown": 7,
+            "relevant": 6
+          },
+          "previewsFilterOnly": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "previewsRanked": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 6,
+          "relevantRetrieved": 1,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 1,
+            "relevant": 1
+          },
+          "ranked": {
+            "shown": 1,
+            "relevant": 1
+          },
+          "previewsFilterOnly": {
+            "shown": 0,
+            "relevant": 0
+          },
+          "previewsRanked": {
+            "shown": 0,
+            "relevant": 0
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 219,
+        "relevantTotal": 6,
+        "relevantRetrieved": 6,
+        "unranked": {
+          "shown": 10,
+          "relevant": 0
+        },
+        "filterOnly": {
+          "shown": 7,
+          "relevant": 6
+        },
+        "ranked": {
+          "shown": 7,
+          "relevant": 6
+        },
+        "previewsFilterOnly": {
+          "shown": 4,
+          "relevant": 4
+        },
+        "previewsRanked": {
+          "shown": 4,
+          "relevant": 4
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c19",
+      "icp": "CTOs at fintech companies in London",
+      "candidates": 115,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 115,
+          "relevantTotal": 6,
+          "relevantRetrieved": 6,
+          "unranked": {
+            "shown": 10,
+            "relevant": 2
+          },
+          "filterOnly": {
+            "shown": 10,
+            "relevant": 6
+          },
+          "ranked": {
+            "shown": 10,
+            "relevant": 6
+          },
+          "previewsFilterOnly": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "previewsRanked": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 6,
+          "relevantRetrieved": 3,
+          "unranked": {
+            "shown": 10,
+            "relevant": 2
+          },
+          "filterOnly": {
+            "shown": 4,
+            "relevant": 3
+          },
+          "ranked": {
+            "shown": 4,
+            "relevant": 3
+          },
+          "previewsFilterOnly": {
+            "shown": 3,
+            "relevant": 3
+          },
+          "previewsRanked": {
+            "shown": 3,
+            "relevant": 3
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 115,
+        "relevantTotal": 6,
+        "relevantRetrieved": 6,
+        "unranked": {
+          "shown": 10,
+          "relevant": 2
+        },
+        "filterOnly": {
+          "shown": 10,
+          "relevant": 6
+        },
+        "ranked": {
+          "shown": 10,
+          "relevant": 6
+        },
+        "previewsFilterOnly": {
+          "shown": 4,
+          "relevant": 4
+        },
+        "previewsRanked": {
+          "shown": 4,
+          "relevant": 4
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c20",
+      "icp": "HR directors in India at companies with over 500 employees",
+      "candidates": 104,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 104,
+          "relevantTotal": 8,
+          "relevantRetrieved": 8,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 8,
+            "relevant": 8
+          },
+          "ranked": {
+            "shown": 8,
+            "relevant": 8
+          },
+          "previewsFilterOnly": {
+            "shown": 6,
+            "relevant": 6
+          },
+          "previewsRanked": {
+            "shown": 6,
+            "relevant": 6
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 8,
+          "relevantRetrieved": 1,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 1,
+            "relevant": 1
+          },
+          "ranked": {
+            "shown": 1,
+            "relevant": 1
+          },
+          "previewsFilterOnly": {
+            "shown": 1,
+            "relevant": 1
+          },
+          "previewsRanked": {
+            "shown": 1,
+            "relevant": 1
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 104,
+        "relevantTotal": 8,
+        "relevantRetrieved": 8,
+        "unranked": {
+          "shown": 10,
+          "relevant": 0
+        },
+        "filterOnly": {
+          "shown": 8,
+          "relevant": 8
+        },
+        "ranked": {
+          "shown": 8,
+          "relevant": 8
+        },
+        "previewsFilterOnly": {
+          "shown": 6,
+          "relevant": 6
+        },
+        "previewsRanked": {
+          "shown": 6,
+          "relevant": 6
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c21",
+      "icp": "VP of Marketing at e-commerce companies in France",
+      "candidates": 107,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 107,
+          "relevantTotal": 6,
+          "relevantRetrieved": 6,
+          "unranked": {
+            "shown": 10,
+            "relevant": 1
+          },
+          "filterOnly": {
+            "shown": 7,
+            "relevant": 6
+          },
+          "ranked": {
+            "shown": 7,
+            "relevant": 6
+          },
+          "previewsFilterOnly": {
+            "shown": 5,
+            "relevant": 5
+          },
+          "previewsRanked": {
+            "shown": 5,
+            "relevant": 5
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 6,
+          "relevantRetrieved": 3,
+          "unranked": {
+            "shown": 10,
+            "relevant": 1
+          },
+          "filterOnly": {
+            "shown": 3,
+            "relevant": 3
+          },
+          "ranked": {
+            "shown": 3,
+            "relevant": 3
+          },
+          "previewsFilterOnly": {
+            "shown": 3,
+            "relevant": 3
+          },
+          "previewsRanked": {
+            "shown": 3,
+            "relevant": 3
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 107,
+        "relevantTotal": 6,
+        "relevantRetrieved": 6,
+        "unranked": {
+          "shown": 10,
+          "relevant": 1
+        },
+        "filterOnly": {
+          "shown": 7,
+          "relevant": 6
+        },
+        "ranked": {
+          "shown": 7,
+          "relevant": 6
+        },
+        "previewsFilterOnly": {
+          "shown": 5,
+          "relevant": 5
+        },
+        "previewsRanked": {
+          "shown": 5,
+          "relevant": 5
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c22",
+      "icp": "Software engineers in Ukraine",
+      "candidates": 41,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 41,
+          "relevantTotal": 8,
+          "relevantRetrieved": 8,
+          "unranked": {
+            "shown": 10,
+            "relevant": 2
+          },
+          "filterOnly": {
+            "shown": 10,
+            "relevant": 8
+          },
+          "ranked": {
+            "shown": 10,
+            "relevant": 8
+          },
+          "previewsFilterOnly": {
+            "shown": 6,
+            "relevant": 6
+          },
+          "previewsRanked": {
+            "shown": 6,
+            "relevant": 6
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 8,
+          "relevantRetrieved": 8,
+          "unranked": {
+            "shown": 10,
+            "relevant": 2
+          },
+          "filterOnly": {
+            "shown": 10,
+            "relevant": 8
+          },
+          "ranked": {
+            "shown": 10,
+            "relevant": 8
+          },
+          "previewsFilterOnly": {
+            "shown": 6,
+            "relevant": 6
+          },
+          "previewsRanked": {
+            "shown": 6,
+            "relevant": 6
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 41,
+        "relevantTotal": 8,
+        "relevantRetrieved": 8,
+        "unranked": {
+          "shown": 10,
+          "relevant": 2
+        },
+        "filterOnly": {
+          "shown": 10,
+          "relevant": 8
+        },
+        "ranked": {
+          "shown": 10,
+          "relevant": 8
+        },
+        "previewsFilterOnly": {
+          "shown": 6,
+          "relevant": 6
+        },
+        "previewsRanked": {
+          "shown": 6,
+          "relevant": 6
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c23",
+      "icp": "CEOs in Australia",
+      "candidates": 84,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 84,
+          "relevantTotal": 7,
+          "relevantRetrieved": 7,
+          "unranked": {
+            "shown": 10,
+            "relevant": 2
+          },
+          "filterOnly": {
+            "shown": 7,
+            "relevant": 7
+          },
+          "ranked": {
+            "shown": 7,
+            "relevant": 7
+          },
+          "previewsFilterOnly": {
+            "shown": 6,
+            "relevant": 6
+          },
+          "previewsRanked": {
+            "shown": 6,
+            "relevant": 6
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 7,
+          "relevantRetrieved": 4,
+          "unranked": {
+            "shown": 10,
+            "relevant": 2
+          },
+          "filterOnly": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "ranked": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "previewsFilterOnly": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "previewsRanked": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 84,
+        "relevantTotal": 7,
+        "relevantRetrieved": 7,
+        "unranked": {
+          "shown": 10,
+          "relevant": 2
+        },
+        "filterOnly": {
+          "shown": 7,
+          "relevant": 7
+        },
+        "ranked": {
+          "shown": 7,
+          "relevant": 7
+        },
+        "previewsFilterOnly": {
+          "shown": 6,
+          "relevant": 6
+        },
+        "previewsRanked": {
+          "shown": 6,
+          "relevant": 6
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c24",
+      "icp": "Sales directors at manufacturing companies in Brazil",
+      "candidates": 126,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 126,
+          "relevantTotal": 7,
+          "relevantRetrieved": 7,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 10,
+            "relevant": 6
+          },
+          "ranked": {
+            "shown": 10,
+            "relevant": 7
+          },
+          "previewsFilterOnly": {
+            "shown": 6,
+            "relevant": 6
+          },
+          "previewsRanked": {
+            "shown": 6,
+            "relevant": 6
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 7,
+          "relevantRetrieved": 3,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 5,
+            "relevant": 3
+          },
+          "ranked": {
+            "shown": 5,
+            "relevant": 3
+          },
+          "previewsFilterOnly": {
+            "shown": 3,
+            "relevant": 3
+          },
+          "previewsRanked": {
+            "shown": 3,
+            "relevant": 3
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 126,
+        "relevantTotal": 7,
+        "relevantRetrieved": 7,
+        "unranked": {
+          "shown": 10,
+          "relevant": 0
+        },
+        "filterOnly": {
+          "shown": 10,
+          "relevant": 6
+        },
+        "ranked": {
+          "shown": 10,
+          "relevant": 7
+        },
+        "previewsFilterOnly": {
+          "shown": 6,
+          "relevant": 6
+        },
+        "previewsRanked": {
+          "shown": 6,
+          "relevant": 6
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c25",
+      "icp": "Founders and CTOs of fintech startups in the UK, excluding recruiters",
+      "candidates": 183,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 183,
+          "relevantTotal": 12,
+          "relevantRetrieved": 12,
+          "unranked": {
+            "shown": 10,
+            "relevant": 2
+          },
+          "filterOnly": {
+            "shown": 10,
+            "relevant": 7
+          },
+          "ranked": {
+            "shown": 10,
+            "relevant": 10
+          },
+          "previewsFilterOnly": {
+            "shown": 6,
+            "relevant": 6
+          },
+          "previewsRanked": {
+            "shown": 6,
+            "relevant": 6
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 12,
+          "relevantRetrieved": 4,
+          "unranked": {
+            "shown": 10,
+            "relevant": 2
+          },
+          "filterOnly": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "ranked": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "previewsFilterOnly": {
+            "shown": 2,
+            "relevant": 2
+          },
+          "previewsRanked": {
+            "shown": 2,
+            "relevant": 2
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 183,
+        "relevantTotal": 12,
+        "relevantRetrieved": 12,
+        "unranked": {
+          "shown": 10,
+          "relevant": 2
+        },
+        "filterOnly": {
+          "shown": 10,
+          "relevant": 7
+        },
+        "ranked": {
+          "shown": 10,
+          "relevant": 10
+        },
+        "previewsFilterOnly": {
+          "shown": 6,
+          "relevant": 6
+        },
+        "previewsRanked": {
+          "shown": 6,
+          "relevant": 6
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c26",
+      "icp": "Marketing managers at SaaS companies, ideally in Germany",
+      "candidates": 146,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 146,
+          "relevantTotal": 11,
+          "relevantRetrieved": 11,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 10,
+            "relevant": 4
+          },
+          "ranked": {
+            "shown": 10,
+            "relevant": 10
+          },
+          "previewsFilterOnly": {
+            "shown": 9,
+            "relevant": 9
+          },
+          "previewsRanked": {
+            "shown": 9,
+            "relevant": 9
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 11,
+          "relevantRetrieved": 2,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 7,
+            "relevant": 2
+          },
+          "ranked": {
+            "shown": 7,
+            "relevant": 2
+          },
+          "previewsFilterOnly": {
+            "shown": 2,
+            "relevant": 2
+          },
+          "previewsRanked": {
+            "shown": 2,
+            "relevant": 2
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 146,
+        "relevantTotal": 11,
+        "relevantRetrieved": 11,
+        "unranked": {
+          "shown": 10,
+          "relevant": 0
+        },
+        "filterOnly": {
+          "shown": 10,
+          "relevant": 4
+        },
+        "ranked": {
+          "shown": 10,
+          "relevant": 10
+        },
+        "previewsFilterOnly": {
+          "shown": 9,
+          "relevant": 9
+        },
+        "previewsRanked": {
+          "shown": 9,
+          "relevant": 9
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c27",
+      "icp": "CFOs at companies with 1000-5000 employees in the United States",
+      "candidates": 92,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 92,
+          "relevantTotal": 7,
+          "relevantRetrieved": 7,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 7,
+            "relevant": 7
+          },
+          "ranked": {
+            "shown": 7,
+            "relevant": 7
+          },
+          "previewsFilterOnly": {
+            "shown": 5,
+            "relevant": 5
+          },
+          "previewsRanked": {
+            "shown": 5,
+            "relevant": 5
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 7,
+          "relevantRetrieved": 4,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "ranked": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "previewsFilterOnly": {
+            "shown": 2,
+            "relevant": 2
+          },
+          "previewsRanked": {
+            "shown": 2,
+            "relevant": 2
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 92,
+        "relevantTotal": 7,
+        "relevantRetrieved": 7,
+        "unranked": {
+          "shown": 10,
+          "relevant": 0
+        },
+        "filterOnly": {
+          "shown": 7,
+          "relevant": 7
+        },
+        "ranked": {
+          "shown": 7,
+          "relevant": 7
+        },
+        "previewsFilterOnly": {
+          "shown": 5,
+          "relevant": 5
+        },
+        "previewsRanked": {
+          "shown": 5,
+          "relevant": 5
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c28",
+      "icp": "Heads of Sales in San Francisco",
+      "candidates": 63,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 63,
+          "relevantTotal": 9,
+          "relevantRetrieved": 9,
+          "unranked": {
+            "shown": 10,
+            "relevant": 3
+          },
+          "filterOnly": {
+            "shown": 10,
+            "relevant": 6
+          },
+          "ranked": {
+            "shown": 10,
+            "relevant": 9
+          },
+          "previewsFilterOnly": {
+            "shown": 7,
+            "relevant": 7
+          },
+          "previewsRanked": {
+            "shown": 7,
+            "relevant": 7
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 9,
+          "relevantRetrieved": 6,
+          "unranked": {
+            "shown": 10,
+            "relevant": 3
+          },
+          "filterOnly": {
+            "shown": 9,
+            "relevant": 6
+          },
+          "ranked": {
+            "shown": 9,
+            "relevant": 6
+          },
+          "previewsFilterOnly": {
+            "shown": 5,
+            "relevant": 5
+          },
+          "previewsRanked": {
+            "shown": 5,
+            "relevant": 5
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 63,
+        "relevantTotal": 9,
+        "relevantRetrieved": 9,
+        "unranked": {
+          "shown": 10,
+          "relevant": 3
+        },
+        "filterOnly": {
+          "shown": 10,
+          "relevant": 6
+        },
+        "ranked": {
+          "shown": 10,
+          "relevant": 9
+        },
+        "previewsFilterOnly": {
+          "shown": 7,
+          "relevant": 7
+        },
+        "previewsRanked": {
+          "shown": 7,
+          "relevant": 7
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c29",
+      "icp": "Operations managers at logistics companies in India, excluding Mumbai",
+      "candidates": 128,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 128,
+          "relevantTotal": 6,
+          "relevantRetrieved": 6,
+          "unranked": {
+            "shown": 10,
+            "relevant": 2
+          },
+          "filterOnly": {
+            "shown": 6,
+            "relevant": 6
+          },
+          "ranked": {
+            "shown": 6,
+            "relevant": 6
+          },
+          "previewsFilterOnly": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "previewsRanked": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 6,
+          "relevantRetrieved": 5,
+          "unranked": {
+            "shown": 10,
+            "relevant": 2
+          },
+          "filterOnly": {
+            "shown": 5,
+            "relevant": 5
+          },
+          "ranked": {
+            "shown": 5,
+            "relevant": 5
+          },
+          "previewsFilterOnly": {
+            "shown": 3,
+            "relevant": 3
+          },
+          "previewsRanked": {
+            "shown": 3,
+            "relevant": 3
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 128,
+        "relevantTotal": 6,
+        "relevantRetrieved": 6,
+        "unranked": {
+          "shown": 10,
+          "relevant": 2
+        },
+        "filterOnly": {
+          "shown": 6,
+          "relevant": 6
+        },
+        "ranked": {
+          "shown": 6,
+          "relevant": 6
+        },
+        "previewsFilterOnly": {
+          "shown": 4,
+          "relevant": 4
+        },
+        "previewsRanked": {
+          "shown": 4,
+          "relevant": 4
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c30",
+      "icp": "CEOs at SaaS companies in the DACH region",
+      "candidates": 236,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 236,
+          "relevantTotal": 6,
+          "relevantRetrieved": 6,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 10,
+            "relevant": 6
+          },
+          "ranked": {
+            "shown": 10,
+            "relevant": 6
+          },
+          "previewsFilterOnly": {
+            "shown": 5,
+            "relevant": 5
+          },
+          "previewsRanked": {
+            "shown": 5,
+            "relevant": 5
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 6,
+          "relevantRetrieved": 0,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 2,
+            "relevant": 0
+          },
+          "ranked": {
+            "shown": 2,
+            "relevant": 0
+          },
+          "previewsFilterOnly": {
+            "shown": 0,
+            "relevant": 0
+          },
+          "previewsRanked": {
+            "shown": 0,
+            "relevant": 0
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 236,
+        "relevantTotal": 6,
+        "relevantRetrieved": 6,
+        "unranked": {
+          "shown": 10,
+          "relevant": 0
+        },
+        "filterOnly": {
+          "shown": 10,
+          "relevant": 6
+        },
+        "ranked": {
+          "shown": 10,
+          "relevant": 6
+        },
+        "previewsFilterOnly": {
+          "shown": 5,
+          "relevant": 5
+        },
+        "previewsRanked": {
+          "shown": 5,
+          "relevant": 5
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c31",
+      "icp": "VPs of Sales in Europe excluding the United Kingdom",
+      "candidates": 325,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 325,
+          "relevantTotal": 19,
+          "relevantRetrieved": 19,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 10,
+            "relevant": 7
+          },
+          "ranked": {
+            "shown": 10,
+            "relevant": 10
+          },
+          "previewsFilterOnly": {
+            "shown": 10,
+            "relevant": 10
+          },
+          "previewsRanked": {
+            "shown": 10,
+            "relevant": 10
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 19,
+          "relevantRetrieved": 0,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 1,
+            "relevant": 0
+          },
+          "ranked": {
+            "shown": 1,
+            "relevant": 0
+          },
+          "previewsFilterOnly": {
+            "shown": 0,
+            "relevant": 0
+          },
+          "previewsRanked": {
+            "shown": 0,
+            "relevant": 0
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 325,
+        "relevantTotal": 19,
+        "relevantRetrieved": 19,
+        "unranked": {
+          "shown": 10,
+          "relevant": 0
+        },
+        "filterOnly": {
+          "shown": 10,
+          "relevant": 7
+        },
+        "ranked": {
+          "shown": 10,
+          "relevant": 10
+        },
+        "previewsFilterOnly": {
+          "shown": 10,
+          "relevant": 10
+        },
+        "previewsRanked": {
+          "shown": 10,
+          "relevant": 10
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c32",
+      "icp": "Financial controllers at manufacturing companies in Germany",
+      "candidates": 103,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 103,
+          "relevantTotal": 6,
+          "relevantRetrieved": 6,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 7,
+            "relevant": 6
+          },
+          "ranked": {
+            "shown": 7,
+            "relevant": 6
+          },
+          "previewsFilterOnly": {
+            "shown": 5,
+            "relevant": 5
+          },
+          "previewsRanked": {
+            "shown": 5,
+            "relevant": 5
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 6,
+          "relevantRetrieved": 3,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 4,
+            "relevant": 3
+          },
+          "ranked": {
+            "shown": 4,
+            "relevant": 3
+          },
+          "previewsFilterOnly": {
+            "shown": 2,
+            "relevant": 2
+          },
+          "previewsRanked": {
+            "shown": 2,
+            "relevant": 2
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 103,
+        "relevantTotal": 6,
+        "relevantRetrieved": 6,
+        "unranked": {
+          "shown": 10,
+          "relevant": 0
+        },
+        "filterOnly": {
+          "shown": 7,
+          "relevant": 6
+        },
+        "ranked": {
+          "shown": 7,
+          "relevant": 6
+        },
+        "previewsFilterOnly": {
+          "shown": 5,
+          "relevant": 5
+        },
+        "previewsRanked": {
+          "shown": 5,
+          "relevant": 5
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c33",
+      "icp": "Heads of People at companies with fewer than 200 employees in Canada",
+      "candidates": 81,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 81,
+          "relevantTotal": 6,
+          "relevantRetrieved": 6,
+          "unranked": {
+            "shown": 10,
+            "relevant": 1
+          },
+          "filterOnly": {
+            "shown": 6,
+            "relevant": 6
+          },
+          "ranked": {
+            "shown": 6,
+            "relevant": 6
+          },
+          "previewsFilterOnly": {
+            "shown": 5,
+            "relevant": 5
+          },
+          "previewsRanked": {
+            "shown": 5,
+            "relevant": 5
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 6,
+          "relevantRetrieved": 5,
+          "unranked": {
+            "shown": 10,
+            "relevant": 1
+          },
+          "filterOnly": {
+            "shown": 5,
+            "relevant": 5
+          },
+          "ranked": {
+            "shown": 5,
+            "relevant": 5
+          },
+          "previewsFilterOnly": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "previewsRanked": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 81,
+        "relevantTotal": 6,
+        "relevantRetrieved": 6,
+        "unranked": {
+          "shown": 10,
+          "relevant": 1
+        },
+        "filterOnly": {
+          "shown": 6,
+          "relevant": 6
+        },
+        "ranked": {
+          "shown": 6,
+          "relevant": 6
+        },
+        "previewsFilterOnly": {
+          "shown": 5,
+          "relevant": 5
+        },
+        "previewsRanked": {
+          "shown": 5,
+          "relevant": 5
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c34",
+      "icp": "SDRs at SaaS companies in the US",
+      "candidates": 191,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 191,
+          "relevantTotal": 8,
+          "relevantRetrieved": 8,
+          "unranked": {
+            "shown": 10,
+            "relevant": 1
+          },
+          "filterOnly": {
+            "shown": 10,
+            "relevant": 5
+          },
+          "ranked": {
+            "shown": 10,
+            "relevant": 8
+          },
+          "previewsFilterOnly": {
+            "shown": 3,
+            "relevant": 3
+          },
+          "previewsRanked": {
+            "shown": 3,
+            "relevant": 3
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 8,
+          "relevantRetrieved": 2,
+          "unranked": {
+            "shown": 10,
+            "relevant": 1
+          },
+          "filterOnly": {
+            "shown": 3,
+            "relevant": 2
+          },
+          "ranked": {
+            "shown": 3,
+            "relevant": 2
+          },
+          "previewsFilterOnly": {
+            "shown": 2,
+            "relevant": 2
+          },
+          "previewsRanked": {
+            "shown": 2,
+            "relevant": 2
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 191,
+        "relevantTotal": 8,
+        "relevantRetrieved": 8,
+        "unranked": {
+          "shown": 10,
+          "relevant": 1
+        },
+        "filterOnly": {
+          "shown": 10,
+          "relevant": 5
+        },
+        "ranked": {
+          "shown": 10,
+          "relevant": 8
+        },
+        "previewsFilterOnly": {
+          "shown": 3,
+          "relevant": 3
+        },
+        "previewsRanked": {
+          "shown": 3,
+          "relevant": 3
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c35",
+      "icp": "CMOs at cybersecurity companies with at least 200 employees",
+      "candidates": 79,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 79,
+          "relevantTotal": 6,
+          "relevantRetrieved": 6,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 10,
+            "relevant": 5
+          },
+          "ranked": {
+            "shown": 10,
+            "relevant": 5
+          },
+          "previewsFilterOnly": {
+            "shown": 2,
+            "relevant": 2
+          },
+          "previewsRanked": {
+            "shown": 2,
+            "relevant": 2
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 6,
+          "relevantRetrieved": 5,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 9,
+            "relevant": 5
+          },
+          "ranked": {
+            "shown": 9,
+            "relevant": 5
+          },
+          "previewsFilterOnly": {
+            "shown": 2,
+            "relevant": 2
+          },
+          "previewsRanked": {
+            "shown": 2,
+            "relevant": 2
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 79,
+        "relevantTotal": 6,
+        "relevantRetrieved": 6,
+        "unranked": {
+          "shown": 10,
+          "relevant": 0
+        },
+        "filterOnly": {
+          "shown": 10,
+          "relevant": 5
+        },
+        "ranked": {
+          "shown": 10,
+          "relevant": 5
+        },
+        "previewsFilterOnly": {
+          "shown": 2,
+          "relevant": 2
+        },
+        "previewsRanked": {
+          "shown": 2,
+          "relevant": 2
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c36",
+      "icp": "Founders in Spain excluding marketing agencies",
+      "candidates": 65,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 65,
+          "relevantTotal": 6,
+          "relevantRetrieved": 6,
+          "unranked": {
+            "shown": 10,
+            "relevant": 1
+          },
+          "filterOnly": {
+            "shown": 10,
+            "relevant": 6
+          },
+          "ranked": {
+            "shown": 10,
+            "relevant": 6
+          },
+          "previewsFilterOnly": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "previewsRanked": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 6,
+          "relevantRetrieved": 4,
+          "unranked": {
+            "shown": 10,
+            "relevant": 1
+          },
+          "filterOnly": {
+            "shown": 7,
+            "relevant": 4
+          },
+          "ranked": {
+            "shown": 7,
+            "relevant": 4
+          },
+          "previewsFilterOnly": {
+            "shown": 3,
+            "relevant": 3
+          },
+          "previewsRanked": {
+            "shown": 3,
+            "relevant": 3
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 65,
+        "relevantTotal": 6,
+        "relevantRetrieved": 6,
+        "unranked": {
+          "shown": 10,
+          "relevant": 1
+        },
+        "filterOnly": {
+          "shown": 10,
+          "relevant": 6
+        },
+        "ranked": {
+          "shown": 10,
+          "relevant": 6
+        },
+        "previewsFilterOnly": {
+          "shown": 4,
+          "relevant": 4
+        },
+        "previewsRanked": {
+          "shown": 4,
+          "relevant": 4
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c37",
+      "icp": "Directors of Customer Success at healthcare companies in the UK",
+      "candidates": 138,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 138,
+          "relevantTotal": 6,
+          "relevantRetrieved": 6,
+          "unranked": {
+            "shown": 10,
+            "relevant": 1
+          },
+          "filterOnly": {
+            "shown": 6,
+            "relevant": 6
+          },
+          "ranked": {
+            "shown": 6,
+            "relevant": 6
+          },
+          "previewsFilterOnly": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "previewsRanked": {
+            "shown": 4,
+            "relevant": 4
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 6,
+          "relevantRetrieved": 1,
+          "unranked": {
+            "shown": 10,
+            "relevant": 1
+          },
+          "filterOnly": {
+            "shown": 1,
+            "relevant": 1
+          },
+          "ranked": {
+            "shown": 1,
+            "relevant": 1
+          },
+          "previewsFilterOnly": {
+            "shown": 0,
+            "relevant": 0
+          },
+          "previewsRanked": {
+            "shown": 0,
+            "relevant": 0
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 138,
+        "relevantTotal": 6,
+        "relevantRetrieved": 6,
+        "unranked": {
+          "shown": 10,
+          "relevant": 1
+        },
+        "filterOnly": {
+          "shown": 6,
+          "relevant": 6
+        },
+        "ranked": {
+          "shown": 6,
+          "relevant": 6
+        },
+        "previewsFilterOnly": {
+          "shown": 4,
+          "relevant": 4
+        },
+        "previewsRanked": {
+          "shown": 4,
+          "relevant": 4
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c38",
+      "icp": "CTOs at edtech companies in India with up to 50 employees",
+      "candidates": 125,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 125,
+          "relevantTotal": 7,
+          "relevantRetrieved": 7,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 8,
+            "relevant": 7
+          },
+          "ranked": {
+            "shown": 8,
+            "relevant": 7
+          },
+          "previewsFilterOnly": {
+            "shown": 2,
+            "relevant": 2
+          },
+          "previewsRanked": {
+            "shown": 2,
+            "relevant": 2
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 7,
+          "relevantRetrieved": 1,
+          "unranked": {
+            "shown": 10,
+            "relevant": 0
+          },
+          "filterOnly": {
+            "shown": 1,
+            "relevant": 1
+          },
+          "ranked": {
+            "shown": 1,
+            "relevant": 1
+          },
+          "previewsFilterOnly": {
+            "shown": 0,
+            "relevant": 0
+          },
+          "previewsRanked": {
+            "shown": 0,
+            "relevant": 0
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 125,
+        "relevantTotal": 7,
+        "relevantRetrieved": 7,
+        "unranked": {
+          "shown": 10,
+          "relevant": 0
+        },
+        "filterOnly": {
+          "shown": 8,
+          "relevant": 7
+        },
+        "ranked": {
+          "shown": 8,
+          "relevant": 7
+        },
+        "previewsFilterOnly": {
+          "shown": 2,
+          "relevant": 2
+        },
+        "previewsRanked": {
+          "shown": 2,
+          "relevant": 2
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c39",
+      "icp": "Heads of Marketing at fintech companies in Singapore or Australia",
+      "candidates": 154,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 154,
+          "relevantTotal": 6,
+          "relevantRetrieved": 6,
+          "unranked": {
+            "shown": 10,
+            "relevant": 1
+          },
+          "filterOnly": {
+            "shown": 10,
+            "relevant": 5
+          },
+          "ranked": {
+            "shown": 10,
+            "relevant": 6
+          },
+          "previewsFilterOnly": {
+            "shown": 1,
+            "relevant": 1
+          },
+          "previewsRanked": {
+            "shown": 1,
+            "relevant": 1
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 6,
+          "relevantRetrieved": 2,
+          "unranked": {
+            "shown": 10,
+            "relevant": 1
+          },
+          "filterOnly": {
+            "shown": 3,
+            "relevant": 2
+          },
+          "ranked": {
+            "shown": 3,
+            "relevant": 2
+          },
+          "previewsFilterOnly": {
+            "shown": 1,
+            "relevant": 1
+          },
+          "previewsRanked": {
+            "shown": 1,
+            "relevant": 1
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 154,
+        "relevantTotal": 6,
+        "relevantRetrieved": 6,
+        "unranked": {
+          "shown": 10,
+          "relevant": 1
+        },
+        "filterOnly": {
+          "shown": 10,
+          "relevant": 5
+        },
+        "ranked": {
+          "shown": 10,
+          "relevant": 6
+        },
+        "previewsFilterOnly": {
+          "shown": 1,
+          "relevant": 1
+        },
+        "previewsRanked": {
+          "shown": 1,
+          "relevant": 1
+        },
+        "relevantDisqualified": 0
+      }
+    },
+    {
+      "id": "c40",
+      "icp": "Chief Operating Officers at e-commerce companies in Canada, not including agencies",
+      "candidates": 136,
+      "violations": [],
+      "runs": {
+        "unrestricted": {
+          "retrieved": 136,
+          "relevantTotal": 6,
+          "relevantRetrieved": 6,
+          "unranked": {
+            "shown": 10,
+            "relevant": 1
+          },
+          "filterOnly": {
+            "shown": 6,
+            "relevant": 6
+          },
+          "ranked": {
+            "shown": 6,
+            "relevant": 6
+          },
+          "previewsFilterOnly": {
+            "shown": 5,
+            "relevant": 5
+          },
+          "previewsRanked": {
+            "shown": 5,
+            "relevant": 5
+          },
+          "relevantDisqualified": 0
+        },
+        "default": {
+          "retrieved": 40,
+          "relevantTotal": 6,
+          "relevantRetrieved": 3,
+          "unranked": {
+            "shown": 10,
+            "relevant": 1
+          },
+          "filterOnly": {
+            "shown": 3,
+            "relevant": 3
+          },
+          "ranked": {
+            "shown": 3,
+            "relevant": 3
+          },
+          "previewsFilterOnly": {
+            "shown": 3,
+            "relevant": 3
+          },
+          "previewsRanked": {
+            "shown": 3,
+            "relevant": 3
+          },
+          "relevantDisqualified": 0
+        }
+      },
+      "oracle": {
+        "retrieved": 136,
+        "relevantTotal": 6,
+        "relevantRetrieved": 6,
+        "unranked": {
+          "shown": 10,
+          "relevant": 1
+        },
+        "filterOnly": {
+          "shown": 6,
+          "relevant": 6
+        },
+        "ranked": {
+          "shown": 6,
+          "relevant": 6
+        },
+        "previewsFilterOnly": {
+          "shown": 5,
+          "relevant": 5
+        },
+        "previewsRanked": {
+          "shown": 5,
+          "relevant": 5
+        },
+        "relevantDisqualified": 0
+      }
+    }
+  ]
+}
