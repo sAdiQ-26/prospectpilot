@@ -144,7 +144,7 @@ export function FiltersPanel({
     set("preferred", draft.preferred.includes(d) ? draft.preferred.filter((x) => x !== d) : [...draft.preferred, d]);
 
   const numberInput = (key: "employeeMin" | "employeeMax", label: string) => (
-    <label className="flex flex-1 flex-col text-xs font-medium text-slate-600">
+    <label className="flex min-w-0 flex-1 flex-col text-xs font-medium text-slate-600">
       {label}
       <input
         type="number"
@@ -152,7 +152,7 @@ export function FiltersPanel({
         inputMode="numeric"
         value={draft[key] ?? ""}
         onChange={(e) => set(key, e.target.value === "" ? null : Math.max(1, Math.floor(Number(e.target.value))))}
-        className="mt-1 rounded-lg border border-slate-200 px-2 py-1.5 text-xs text-slate-900 focus:border-indigo-500 focus:outline-none"
+        className="mt-1 w-full min-w-0 rounded-lg border border-slate-200 px-2 py-1.5 text-xs text-slate-900 focus:border-indigo-500 focus:outline-none"
       />
     </label>
   );

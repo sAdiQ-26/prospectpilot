@@ -117,6 +117,8 @@ test("filters can be edited and re-run", async ({ page }) => {
   await expect(page.getByText("Berlin", { exact: true }).first()).toBeVisible();
 
   await page.getByRole("button", { name: "Edit filters" }).click();
+  // The open editor must fit narrow screens too.
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)).toBeLessThanOrEqual(0);
   await page.getByRole("button", { name: "Remove Berlin" }).click();
   const locations = page.getByLabel("Locations", { exact: true });
   await locations.fill("Munich");

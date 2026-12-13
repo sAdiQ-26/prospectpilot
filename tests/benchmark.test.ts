@@ -217,7 +217,8 @@ describe("ICP benchmark (production pipeline)", async () => {
     expect(results.every((r) => r.runs.unrestricted.relevantTotal > 0)).toBe(true);
   });
 
-  it("is deterministic", async () => {
+  // Re-runs all 120 pipeline searches; CI runners need more than the 5 s default.
+  it("is deterministic", { timeout: 60_000 }, async () => {
     const again = await run();
     expect(summarise(again.results, again.fieldTotals)).toEqual(s);
   });

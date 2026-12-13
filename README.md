@@ -2,6 +2,16 @@
 
 **Explainable lead prioritisation: spend contact credits only on leads that fit.**
 
+**Live demo: https://prospectpilot-gamma.vercel.app**. No sign-up or API key needed. It runs on clearly labelled fictional data with the rule-based ICP parser, and payments are disabled.
+
+Source: https://github.com/sAdiQ-26/prospectpilot · Prompts: [PROMPTS.md](PROMPTS.md)
+
+**Try it:**
+1. Pick an example ICP or type your own, e.g. "VPs of Sales at SaaS companies in Germany, ideally Berlin, with no more than 500 employees, no recruiters".
+2. Check the parsed criteria chips; use **Edit filters** to change them and re-run.
+3. Open **Why this score?** on a lead.
+4. Use **Select top 5**, then **Export shortlist (CSV)**.
+
 ProspectPilot is a growth experiment for a B2B contact-data platform (think AeroLeads). A user describes their ideal customer in one sentence. ProspectPilot turns that into editable criteria, drops contacts that fail a stated requirement *before* any credit is spent, ranks the rest with a per-criterion explanation, and lets the user shortlist and export just the contacts worth paying for.
 
 > **Data honesty.** Out of the box, ProspectPilot runs in **demo mode**: every prospect is a fictional record generated locally, labelled "Demo" in the UI and `SYNTHETIC DEMO DATA` in every CSV row, with emails on the reserved `.example` domain (RFC 2606). No real contact data, vendor integration, live LLM evaluation or conversion results are included or claimed. The benchmark below runs on a synthetic, AI-authored candidate pool; read its caveats before quoting a number.
@@ -47,7 +57,7 @@ What would disprove it: activation (a shortlist export with ≥ 5 distinct, full
 | Credit protection | Records that contradict a requirement or hit an exclusion are dropped and counted. Free email previews go only to fully evidenced leads with a valid email: not to unverified rows (missing data), not to close role matches ("Director" when "VP" is required), and not at all when no role was given |
 | Relaxation, only with consent | When fewer than 5 leads qualify, the app proposes softening **one** requirement and shows how many leads that would add. Nothing is relaxed unless the user clicks; exclusions are never relaxed |
 | Shortlist + export | Checkbox selection, "Select top 5", and CSV export of the selected rows only, with rank, fit score, eligibility, unverified criteria and reasons |
-| Credits CTA | Placed after the list. Counted as *viewed* only when ≥ 50% visible. Links to `UPGRADE_URL` only for live data; demo data gets an honest "would you buy?" fake door |
+| Credits CTA | Placed after the list. Counted as *viewed* only when ≥ 50% visible. Only offered for hidden emails on **fully qualified** leads, never for unverified or close-match rows, and not at all when no role was given. Links to `UPGRADE_URL` only for live data; demo data gets an honest "would you buy?" fake door. No payment is processed anywhere in the app |
 | Event tracking | Server-joined, session-ordered funnel split into live vs demo cohorts |
 | Data sources | Pluggable `ContactProvider`. Synthetic demo provider (default) or a generic HTTP adapter. A live-provider failure returns an error with an explicit "show demo data instead" option, never a silent swap |
 
@@ -225,11 +235,12 @@ Run as an A/B test against the existing filter search, with the session (or acco
 
 ## Setup
 
-Requirements: **Node.js 24+** (see `.nvmrc`; tested locally on Node 26) and npm.
+Requirements: **Node.js 24** (`.nvmrc`, `engines: 24.x`; CI and Vercel run 24) and npm. Node 26 also works locally with an engine warning.
 
 ```bash
+git clone https://github.com/sAdiQ-26/prospectpilot.git
 cd prospectpilot
-npm install
+npm ci
 cp .env.example .env.local   # optional: everything works in demo mode without it
 npm run dev                  # http://localhost:3000
 ```
@@ -316,7 +327,16 @@ npm run check        # lint + typecheck + test + build
 
 ## Deployment
 
-**Vercel:** import the repo, set the root directory to `prospectpilot`, add environment variables (at least `ANTHROPIC_API_KEY` for AI parsing), deploy. `VERCEL` being set enables per-client rate limits from forwarded headers.
+**Vercel (how the live demo is deployed):**
+- Deployed with the Vercel CLI from the repository root:
+
+  ```bash
+  npx vercel deploy --prod
+  ```
+- Next.js is detected automatically, and the Node version comes from `engines`.
+- **No environment variables are set on the public demo**, so it runs the synthetic provider and the rule-based parser. `UPGRADE_URL` is unset, so nothing links to a payment page.
+- To enable Claude parsing, add `ANTHROPIC_API_KEY` in the Vercel project settings (Environment Variables) and redeploy. It is read server-side only.
+- `VERCEL` being set enables per-client rate limits from forwarded headers.
 
 **Any Node 24 host / container:**
 
@@ -365,14 +385,14 @@ Root causes found while working through the reassessment, and what changed. Each
 | --- | --- |
 | Unit, route and benchmark tests pass; lint, typecheck and production build succeed | Verified locally (Node 26, macOS), in the working tree **and** in a clean copy (`npm ci`, then lint, typecheck, test, build, Playwright; no `node_modules`, `.next` or `next-env.d.ts` beforehand) |
 | `typecheck` on a clean checkout | Verified: plain `tsc --noEmit` reproduces the reported `LayoutProps` error; `npm run typecheck` passes |
-| Node 24 (the version CI and `.nvmrc` use) | **Not verified locally**: only Node 26 is installed here |
+| Node 24 (the version CI, `.nvmrc` and Vercel use) | Not run locally (only Node 26 is installed here). On GitHub Actions with Node 24, install, lint and typecheck passed; the Vercel production build succeeded |
 | Browser behaviour on mobile and desktop widths | Verified with Playwright against a production build, using local Chrome, plus a manual pass on the dev server (preference + size + exclusion ICP, rejected short input, held previews, signal relaxation) |
 | Benchmark numbers | Measured, reproducible, but on a synthetic, AI-authored pool and labels (see caveats) |
 | Live Claude extraction quality | **Not verified**: no API key in the dev environment; the LLM path is covered by mocked-SDK tests only |
 | Any real contact-data provider | **Not verified**: no vendor integration exists; the HTTP adapter is tested against mocked responses |
 | Conversion, activation or revenue impact | **Not measured**: no experiment has been run |
-| CI workflow | **Not run**: the project is not in a Git repository here; the workflow is written but untested on GitHub |
-| Vercel deployment | **Not run** in this environment |
+| CI workflow (GitHub Actions, Node 24) | First run: lint and typecheck passed; `npm test` failed on a **timeout** (the benchmark determinism test took 6.3 s against the 5 s default; 377 / 378 passed). The test now has an explicit 60 s budget; see the Actions tab for the current status |
+| Vercel deployment | **Verified 2026-12-13**: https://prospectpilot-gamma.vercel.app is public (HTTP 200, no login). The `/api/status` endpoint reports the synthetic provider, no LLM, no upgrade URL and no config warnings, and `/api/events/summary` is closed (404). Smoke-tested in a browser on desktop and at 375 px mobile: search, filter editing and re-run, "Why this score?", Select top 5, and CSV export (5 rows, every row labelled `SYNTHETIC DEMO DATA`, checked on desktop). The demo CTA says there is nothing to buy; no console errors |
 
 ## Limitations
 
