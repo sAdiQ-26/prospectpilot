@@ -385,13 +385,13 @@ Root causes found while working through the reassessment, and what changed. Each
 | --- | --- |
 | Unit, route and benchmark tests pass; lint, typecheck and production build succeed | Verified locally (Node 26, macOS), in the working tree **and** in a clean copy (`npm ci`, then lint, typecheck, test, build, Playwright; no `node_modules`, `.next` or `next-env.d.ts` beforehand) |
 | `typecheck` on a clean checkout | Verified: plain `tsc --noEmit` reproduces the reported `LayoutProps` error; `npm run typecheck` passes |
-| Node 24 (the version CI, `.nvmrc` and Vercel use) | Not run locally (only Node 26 is installed here). On GitHub Actions with Node 24, install, lint and typecheck passed; the Vercel production build succeeded |
+| Node 24 (the version CI, `.nvmrc` and Vercel use) | Verified on GitHub Actions (full CI) and by the Vercel production build; not run locally, where only Node 26 is installed |
 | Browser behaviour on mobile and desktop widths | Verified with Playwright against a production build, using local Chrome, plus a manual pass on the dev server (preference + size + exclusion ICP, rejected short input, held previews, signal relaxation) |
 | Benchmark numbers | Measured, reproducible, but on a synthetic, AI-authored pool and labels (see caveats) |
 | Live Claude extraction quality | **Not verified**: no API key in the dev environment; the LLM path is covered by mocked-SDK tests only |
 | Any real contact-data provider | **Not verified**: no vendor integration exists; the HTTP adapter is tested against mocked responses |
 | Conversion, activation or revenue impact | **Not measured**: no experiment has been run |
-| CI workflow (GitHub Actions, Node 24) | First run: lint and typecheck passed; `npm test` failed on a **timeout** (the benchmark determinism test took 6.3 s against the 5 s default; 377 / 378 passed). The test now has an explicit 60 s budget; see the Actions tab for the current status |
+| CI workflow (GitHub Actions, Node 24) | **Passing**: `npm ci`, lint, typecheck, 378 tests, build and the Playwright smoke tests (mobile + desktop, Chromium). The first run failed only on a timeout: the benchmark determinism test took 6.3 s against the 5 s default; it now has an explicit 60 s budget |
 | Vercel deployment | **Verified 2026-12-13**: https://prospectpilot-gamma.vercel.app is public (HTTP 200, no login). The `/api/status` endpoint reports the synthetic provider, no LLM, no upgrade URL and no config warnings, and `/api/events/summary` is closed (404). Smoke-tested in a browser on desktop and at 375 px mobile: search, filter editing and re-run, "Why this score?", Select top 5, and CSV export (5 rows, every row labelled `SYNTHETIC DEMO DATA`, checked on desktop). The demo CTA says there is nothing to buy; no console errors |
 
 ## Limitations
